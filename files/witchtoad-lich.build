@@ -1,0 +1,2185 @@
+{
+ "name": "Witchtoad Lich, level 1 to 100",
+ "description": "Level with Essence Drain and Contagion, swap to Elemental Weakness with Doedre's Undoing at 65. Passives, gems and gear show up at the level you need them.",
+ "ascendancy": "Witch3",
+ "passives": [
+  {
+   "id": "spells18",
+   "level_interval": [
+    2,
+    100
+   ],
+   "additional_text": "<b>{Step 1}, level 2"
+  },
+  {
+   "id": "spells15",
+   "level_interval": [
+    3,
+    100
+   ],
+   "additional_text": "<b>{Step 2}, level 3"
+  },
+  {
+   "id": "spell_criticals2__",
+   "level_interval": [
+    4,
+    100
+   ],
+   "additional_text": "<b>{Step 3}, level 4"
+  },
+  {
+   "id": "spell_criticals1",
+   "level_interval": [
+    5,
+    100
+   ],
+   "additional_text": "<b>{Step 4}, level 5"
+  },
+  {
+   "id": "witch_sorceress_notable1",
+   "level_interval": [
+    6,
+    100
+   ],
+   "additional_text": "<b>{Step 5}, level 6"
+  },
+  {
+   "id": "elemental14",
+   "level_interval": [
+    7,
+    100
+   ],
+   "additional_text": "<b>{Step 6}, level 7"
+  },
+  {
+   "id": "lightning6",
+   "level_interval": [
+    8,
+    100
+   ],
+   "additional_text": "<b>{Step 7}, level 8"
+  },
+  {
+   "id": "lightning34",
+   "level_interval": [
+    9,
+    100
+   ],
+   "additional_text": "<b>{Step 8}, level 9"
+  },
+  {
+   "id": "sorcerer_start3",
+   "level_interval": [
+    9,
+    100
+   ],
+   "additional_text": "<b>{Step 9}, level 9"
+  },
+  {
+   "id": "elemental15",
+   "level_interval": [
+    9,
+    100
+   ],
+   "additional_text": "<b>{Step 10}, level 9"
+  },
+  {
+   "id": "intelligence15",
+   "level_interval": [
+    10,
+    100
+   ],
+   "additional_text": "<b>{Step 11}, level 10\nTake <gold>{Dexterity}."
+  },
+  {
+   "id": "intelligence16",
+   "level_interval": [
+    11,
+    100
+   ],
+   "additional_text": "<b>{Step 12}, level 11\nTake <gold>{Strength}."
+  },
+  {
+   "id": "intelligence17",
+   "level_interval": [
+    12,
+    100
+   ],
+   "additional_text": "<b>{Step 13}, level 12\nTake <gold>{Strength}."
+  },
+  {
+   "id": "energy_shield11",
+   "level_interval": [
+    12,
+    100
+   ],
+   "additional_text": "<b>{Step 14}, level 12"
+  },
+  {
+   "id": "energy_shield37",
+   "level_interval": [
+    12,
+    100
+   ],
+   "additional_text": "<b>{Step 15}, level 12"
+  },
+  {
+   "id": "energy_shield10_",
+   "level_interval": [
+    13,
+    100
+   ],
+   "additional_text": "<b>{Step 16}, level 13"
+  },
+  {
+   "id": "witch_sorceress_notable2",
+   "level_interval": [
+    14,
+    100
+   ],
+   "additional_text": "<b>{Step 17}, level 14"
+  },
+  {
+   "id": "intelligence84",
+   "level_interval": [
+    15,
+    100
+   ],
+   "additional_text": "<b>{Step 18}, level 15\nTake <gold>{Strength}."
+  },
+  {
+   "id": "energy_shield12",
+   "level_interval": [
+    16,
+    100
+   ],
+   "additional_text": "<b>{Step 19}, level 16"
+  },
+  {
+   "id": "energy_shield16",
+   "level_interval": [
+    17,
+    100
+   ],
+   "additional_text": "<b>{Step 20}, level 17"
+  },
+  {
+   "id": "energy_shield35",
+   "level_interval": [
+    18,
+    100
+   ],
+   "additional_text": "<b>{Step 21}, level 18"
+  },
+  {
+   "id": "energy_shield7",
+   "level_interval": [
+    19,
+    100
+   ],
+   "additional_text": "<b>{Step 22}, level 19"
+  },
+  {
+   "id": "intelligence85",
+   "level_interval": [
+    20,
+    100
+   ],
+   "additional_text": "<b>{Step 23}, level 20\nTake <gold>{Intelligence}."
+  },
+  {
+   "id": "chaos1",
+   "level_interval": [
+    21,
+    100
+   ],
+   "additional_text": "<b>{Step 24}, level 21"
+  },
+  {
+   "id": "chaos2",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "<b>{Step 25}, level 22"
+  },
+  {
+   "id": "chaos12",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "<b>{Step 26}, level 22"
+  },
+  {
+   "id": "chaos37",
+   "level_interval": [
+    22,
+    100
+   ],
+   "additional_text": "<b>{Step 27}, level 22"
+  },
+  {
+   "id": "energy_shield13",
+   "level_interval": [
+    23,
+    100
+   ],
+   "additional_text": "<b>{Step 28}, level 23"
+  },
+  {
+   "id": "energy_shield34_",
+   "level_interval": [
+    24,
+    100
+   ],
+   "additional_text": "<b>{Step 29}, level 24"
+  },
+  {
+   "id": "energy_shield27",
+   "level_interval": [
+    25,
+    100
+   ],
+   "additional_text": "<b>{Step 30}, level 25"
+  },
+  {
+   "id": "energy_shield21",
+   "level_interval": [
+    26,
+    100
+   ],
+   "additional_text": "<b>{Step 31}, level 26"
+  },
+  {
+   "id": "spells1",
+   "level_interval": [
+    27,
+    100
+   ],
+   "additional_text": "<b>{Step 32}, level 27"
+  },
+  {
+   "id": "spells3",
+   "level_interval": [
+    28,
+    100
+   ],
+   "additional_text": "<b>{Step 33}, level 28"
+  },
+  {
+   "id": "spells12",
+   "level_interval": [
+    28,
+    100
+   ],
+   "additional_text": "<b>{Step 34}, level 28"
+  },
+  {
+   "id": "spells33",
+   "level_interval": [
+    28,
+    100
+   ],
+   "additional_text": "<b>{Step 35}, level 28"
+  },
+  {
+   "id": "intelligence6",
+   "level_interval": [
+    29,
+    100
+   ],
+   "additional_text": "<b>{Step 36}, level 29\nTake <gold>{Intelligence}."
+  },
+  {
+   "id": "attributes21",
+   "level_interval": [
+    30,
+    100
+   ],
+   "additional_text": "<b>{Step 37}, level 30\nTake <gold>{Intelligence}."
+  },
+  {
+   "id": "attributes57",
+   "level_interval": [
+    31,
+    100
+   ],
+   "additional_text": "<b>{Step 38}, level 31\nTake <gold>{Intelligence}."
+  },
+  {
+   "id": "intelligence46",
+   "level_interval": [
+    32,
+    100
+   ],
+   "additional_text": "<b>{Step 39}, level 32\nTake <gold>{Intelligence}."
+  },
+  {
+   "id": "intelligence47",
+   "level_interval": [
+    33,
+    100
+   ],
+   "additional_text": "<b>{Step 40}, level 33\nTake <gold>{Intelligence}."
+  },
+  {
+   "id": "attributes78",
+   "level_interval": [
+    34,
+    100
+   ],
+   "additional_text": "<b>{Step 41}, level 34\nTake <gold>{Intelligence}."
+  },
+  {
+   "id": "energy_shield29",
+   "level_interval": [
+    34,
+    100
+   ],
+   "additional_text": "<b>{Step 42}, level 34"
+  },
+  {
+   "id": "energy_shield41",
+   "level_interval": [
+    34,
+    100
+   ],
+   "additional_text": "<b>{Step 43}, level 34"
+  },
+  {
+   "id": "energy_shield38",
+   "level_interval": [
+    35,
+    100
+   ],
+   "additional_text": "<b>{Step 44}, level 35"
+  },
+  {
+   "id": "chaos3",
+   "level_interval": [
+    36,
+    100
+   ],
+   "additional_text": "<b>{Step 45}, level 36"
+  },
+  {
+   "id": "chaos16",
+   "level_interval": [
+    37,
+    100
+   ],
+   "additional_text": "<b>{Step 46}, level 37"
+  },
+  {
+   "id": "chaos18_",
+   "level_interval": [
+    38,
+    100
+   ],
+   "additional_text": "<b>{Step 47}, level 38"
+  },
+  {
+   "id": "chaos36",
+   "level_interval": [
+    39,
+    100
+   ],
+   "additional_text": "<b>{Step 48}, level 39"
+  },
+  {
+   "id": "energy_shield43",
+   "level_interval": [
+    40,
+    100
+   ],
+   "additional_text": "<b>{Step 49}, level 40"
+  },
+  {
+   "id": "energy_shield42__",
+   "level_interval": [
+    41,
+    100
+   ],
+   "additional_text": "<b>{Step 50}, level 41"
+  },
+  {
+   "id": "intelligence13",
+   "level_interval": [
+    42,
+    100
+   ],
+   "additional_text": "<b>{Step 51}, level 42\nTake <gold>{Dexterity}."
+  },
+  {
+   "id": "intelligence26",
+   "level_interval": [
+    43,
+    100
+   ],
+   "additional_text": "<b>{Step 52}, level 43\nTake <gold>{Intelligence}."
+  },
+  {
+   "id": "attributes2",
+   "level_interval": [
+    43,
+    100
+   ],
+   "additional_text": "<b>{Step 53}, level 43\nTake <gold>{Intelligence}."
+  },
+  {
+   "id": "chaos13",
+   "level_interval": [
+    43,
+    100
+   ],
+   "additional_text": "<b>{Step 54}, level 43"
+  },
+  {
+   "id": "chaos14",
+   "level_interval": [
+    44,
+    100
+   ],
+   "additional_text": "<b>{Step 55}, level 44"
+  },
+  {
+   "id": "chaos15",
+   "level_interval": [
+    45,
+    100
+   ],
+   "additional_text": "<b>{Step 56}, level 45"
+  },
+  {
+   "id": "chaos17",
+   "level_interval": [
+    46,
+    100
+   ],
+   "additional_text": "<b>{Step 57}, level 46"
+  },
+  {
+   "id": "chaos34__",
+   "level_interval": [
+    47,
+    100
+   ],
+   "additional_text": "<b>{Step 58}, level 47"
+  },
+  {
+   "id": "intelligence57",
+   "level_interval": [
+    48,
+    100
+   ],
+   "additional_text": "<b>{Step 59}, level 48\nTake <gold>{Intelligence}."
+  },
+  {
+   "id": "intelligence56",
+   "level_interval": [
+    49,
+    100
+   ],
+   "additional_text": "<b>{Step 60}, level 49\nTake <gold>{Intelligence}."
+  },
+  {
+   "id": "intelligence45",
+   "level_interval": [
+    49,
+    100
+   ],
+   "additional_text": "<b>{Step 61}, level 49\nTake <gold>{Intelligence}."
+  },
+  {
+   "id": "intelligence58",
+   "level_interval": [
+    49,
+    100
+   ],
+   "additional_text": "<b>{Step 62}, level 49\nTake <gold>{Intelligence}."
+  },
+  {
+   "id": "intelligence59",
+   "level_interval": [
+    50,
+    100
+   ],
+   "additional_text": "<b>{Step 63}, level 50\nTake <gold>{Intelligence}. Change to Strength once you wear The Vertex."
+  },
+  {
+   "id": "intelligence102",
+   "level_interval": [
+    51,
+    100
+   ],
+   "additional_text": "<b>{Step 64}, level 51"
+  },
+  {
+   "id": "energy_shield46_",
+   "level_interval": [
+    52,
+    100
+   ],
+   "additional_text": "<b>{Step 65}, level 52"
+  },
+  {
+   "id": "energy_shield33_",
+   "level_interval": [
+    52,
+    100
+   ],
+   "additional_text": "<b>{Step 66}, level 52"
+  },
+  {
+   "id": "energy_shield44",
+   "level_interval": [
+    52,
+    100
+   ],
+   "additional_text": "<b>{Step 67}, level 52"
+  },
+  {
+   "id": "intelligence60",
+   "level_interval": [
+    53,
+    100
+   ],
+   "additional_text": "<b>{Step 68}, level 53\nTake <gold>{Strength}."
+  },
+  {
+   "id": "attributes1",
+   "level_interval": [
+    54,
+    100
+   ],
+   "additional_text": "<b>{Step 69}, level 54\nTake <gold>{Dexterity}."
+  },
+  {
+   "id": "attributes86",
+   "level_interval": [
+    55,
+    100
+   ],
+   "additional_text": "<b>{Step 70}, level 55\nTake <gold>{Intelligence}. Change to Strength once you wear The Vertex."
+  },
+  {
+   "id": "intelligence69",
+   "level_interval": [
+    56,
+    100
+   ],
+   "additional_text": "<b>{Step 71}, level 56\nTake <gold>{Intelligence}. Change to Strength once you wear The Vertex."
+  },
+  {
+   "id": "intelligence68",
+   "level_interval": [
+    57,
+    100
+   ],
+   "additional_text": "<b>{Step 72}, level 57\nTake <gold>{Intelligence}. Change to Strength once you wear The Vertex."
+  },
+  {
+   "id": "chaos19",
+   "level_interval": [
+    58,
+    100
+   ],
+   "additional_text": "<b>{Step 73}, level 58"
+  },
+  {
+   "id": "chaos29",
+   "level_interval": [
+    58,
+    100
+   ],
+   "additional_text": "<b>{Step 74}, level 58"
+  },
+  {
+   "id": "chaos22",
+   "level_interval": [
+    58,
+    100
+   ],
+   "additional_text": "<b>{Step 75}, level 58"
+  },
+  {
+   "id": "chaos38",
+   "level_interval": [
+    59,
+    100
+   ],
+   "additional_text": "<b>{Step 76}, level 59"
+  },
+  {
+   "id": "chaos25",
+   "level_interval": [
+    60,
+    100
+   ],
+   "additional_text": "<b>{Step 77}, level 60"
+  },
+  {
+   "id": "chaos26",
+   "level_interval": [
+    60,
+    100
+   ],
+   "additional_text": "<b>{Step 78}, level 60"
+  },
+  {
+   "id": "chaos27",
+   "level_interval": [
+    60,
+    100
+   ],
+   "additional_text": "<b>{Step 79}, level 60"
+  },
+  {
+   "id": "jewel_slot1999",
+   "level_interval": [
+    61,
+    100
+   ],
+   "additional_text": "<b>{Step 80}, level 61\nTime-Lost Sapphire: Withered magnitude on notables, energy shield on small passives."
+  },
+  {
+   "id": "cold7",
+   "level_interval": [
+    62,
+    100
+   ],
+   "additional_text": "<b>{Step 81}, level 62"
+  },
+  {
+   "id": "cold13",
+   "level_interval": [
+    63,
+    100
+   ],
+   "additional_text": "<b>{Step 82}, level 63"
+  },
+  {
+   "id": "cold12",
+   "level_interval": [
+    63,
+    100
+   ],
+   "additional_text": "<b>{Step 83}, level 63"
+  },
+  {
+   "id": "cold38",
+   "level_interval": [
+    63,
+    100
+   ],
+   "additional_text": "<b>{Step 84}, level 63"
+  },
+  {
+   "id": "jewel_slot1976",
+   "level_interval": [
+    64,
+    100
+   ],
+   "additional_text": "<b>{Step 85}, level 64\nPrism of Belief with +3 Elemental Weakness."
+  },
+  {
+   "id": "chaos30",
+   "level_interval": [
+    65,
+    100
+   ],
+   "additional_text": "<b>{Step 86}, level 65"
+  },
+  {
+   "id": "passive_keystone_withering_disintegration",
+   "level_interval": [
+    65,
+    100
+   ],
+   "additional_text": "<b>{Step 87}, level 65\n<red>{Not before you swap to toads.} Turns off all damage over time."
+  },
+  {
+   "id": "triggers1",
+   "level_interval": [
+    65,
+    100
+   ],
+   "additional_text": "<b>{Step 88}, level 65"
+  },
+  {
+   "id": "triggers4",
+   "level_interval": [
+    66,
+    100
+   ],
+   "additional_text": "<b>{Step 89}, level 66"
+  },
+  {
+   "id": "triggers2",
+   "level_interval": [
+    67,
+    100
+   ],
+   "additional_text": "<b>{Step 90}, level 67"
+  },
+  {
+   "id": "triggers17",
+   "level_interval": [
+    68,
+    100
+   ],
+   "additional_text": "<b>{Step 91}, level 68"
+  },
+  {
+   "id": "intelligence43",
+   "level_interval": [
+    69,
+    100
+   ],
+   "additional_text": "<b>{Step 92}, level 69\nTake <gold>{Intelligence}. Change to Strength once you wear The Vertex."
+  },
+  {
+   "id": "intelligence44",
+   "level_interval": [
+    70,
+    100
+   ],
+   "additional_text": "<b>{Step 93}, level 70\nTake <gold>{Intelligence}. Change to Strength once you wear The Vertex."
+  },
+  {
+   "id": "area_spells7",
+   "level_interval": [
+    71,
+    100
+   ],
+   "additional_text": "<b>{Step 94}, level 71"
+  },
+  {
+   "id": "area_spells12",
+   "level_interval": [
+    72,
+    100
+   ],
+   "additional_text": "<b>{Step 95}, level 72"
+  },
+  {
+   "id": "area_spells13_",
+   "level_interval": [
+    73,
+    100
+   ],
+   "additional_text": "<b>{Step 96}, level 73"
+  },
+  {
+   "id": "area_spells28",
+   "level_interval": [
+    74,
+    100
+   ],
+   "additional_text": "<b>{Step 97}, level 74"
+  },
+  {
+   "id": "jewel_slot2006",
+   "level_interval": [
+    75,
+    100
+   ],
+   "additional_text": "<b>{Step 98}, level 75\nSapphire with energy shield, later Heart of the Well."
+  },
+  {
+   "id": "curses19",
+   "level_interval": [
+    76,
+    100
+   ],
+   "additional_text": "<b>{Step 99}, level 76"
+  },
+  {
+   "id": "curses20",
+   "level_interval": [
+    77,
+    100
+   ],
+   "additional_text": "<b>{Step 100}, level 77"
+  },
+  {
+   "id": "curses21",
+   "level_interval": [
+    78,
+    100
+   ],
+   "additional_text": "<b>{Step 101}, level 78"
+  },
+  {
+   "id": "curses10",
+   "level_interval": [
+    79,
+    100
+   ],
+   "additional_text": "<b>{Step 102}, level 79"
+  },
+  {
+   "id": "curses15",
+   "level_interval": [
+    80,
+    100
+   ],
+   "additional_text": "<b>{Step 103}, level 80"
+  },
+  {
+   "id": "curses16",
+   "level_interval": [
+    81,
+    100
+   ],
+   "additional_text": "<b>{Step 104}, level 81"
+  },
+  {
+   "id": "curses17",
+   "level_interval": [
+    82,
+    100
+   ],
+   "additional_text": "<b>{Step 105}, level 82"
+  },
+  {
+   "id": "curses18",
+   "level_interval": [
+    83,
+    100
+   ],
+   "additional_text": "<b>{Step 106}, level 83"
+  },
+  {
+   "id": "jewel_slot2008",
+   "level_interval": [
+    84,
+    100
+   ],
+   "additional_text": "<b>{Step 107}, level 84\nSecond Time-Lost Sapphire. Min-max: Pale Sovereign's Demand with Moderate Liturgy."
+  },
+  {
+   "id": "intelligence54",
+   "level_interval": [
+    85,
+    100
+   ],
+   "additional_text": "<b>{Step 108}, level 85\nTake <gold>{Intelligence}. Change to Strength once you wear The Vertex."
+  },
+  {
+   "id": "intelligence53_",
+   "level_interval": [
+    86,
+    100
+   ],
+   "additional_text": "<b>{Step 109}, level 86\nTake <gold>{Intelligence}. Change to Strength once you wear The Vertex."
+  },
+  {
+   "id": "energy_shield24",
+   "level_interval": [
+    87,
+    100
+   ],
+   "additional_text": "<b>{Step 110}, level 87"
+  },
+  {
+   "id": "energy_shield23",
+   "level_interval": [
+    88,
+    100
+   ],
+   "additional_text": "<b>{Step 111}, level 88"
+  },
+  {
+   "id": "energy_shield36",
+   "level_interval": [
+    89,
+    100
+   ],
+   "additional_text": "<b>{Step 112}, level 89"
+  },
+  {
+   "id": "energy_shield22",
+   "level_interval": [
+    90,
+    100
+   ],
+   "additional_text": "<b>{Step 113}, level 90"
+  },
+  {
+   "id": "energy_shield9",
+   "level_interval": [
+    91,
+    100
+   ],
+   "additional_text": "<b>{Step 114}, level 91"
+  },
+  {
+   "id": "chaos7",
+   "level_interval": [
+    92,
+    100
+   ],
+   "additional_text": "<b>{Step 115}, level 92"
+  },
+  {
+   "id": "chaos9",
+   "level_interval": [
+    93,
+    100
+   ],
+   "additional_text": "<b>{Step 116}, level 93"
+  },
+  {
+   "id": "chaos10",
+   "level_interval": [
+    94,
+    100
+   ],
+   "additional_text": "<b>{Step 117}, level 94"
+  },
+  {
+   "id": "chaos11",
+   "level_interval": [
+    95,
+    100
+   ],
+   "additional_text": "<b>{Step 118}, level 95"
+  },
+  {
+   "id": "projectile_spells1",
+   "level_interval": [
+    96,
+    100
+   ],
+   "additional_text": "<b>{Step 119}, level 96"
+  },
+  {
+   "id": "projectile_spells3",
+   "level_interval": [
+    97,
+    100
+   ],
+   "additional_text": "<b>{Step 120}, level 97"
+  },
+  {
+   "id": "projectile_spells9",
+   "level_interval": [
+    98,
+    100
+   ],
+   "additional_text": "<b>{Step 121}, level 98"
+  },
+  {
+   "id": "projectile_spells2",
+   "level_interval": [
+    99,
+    100
+   ],
+   "additional_text": "<b>{Step 122}, level 99"
+  },
+  {
+   "id": "projectile_spells8",
+   "level_interval": [
+    100,
+    100
+   ],
+   "additional_text": "<b>{Step 123}, level 100"
+  },
+  {
+   "id": "AscendancyWitch3Small6_",
+   "level_interval": [
+    24,
+    100
+   ],
+   "additional_text": "<b>{Ascendancy point 1}, trial 1"
+  },
+  {
+   "id": "AscendancyWitch3Notable5",
+   "level_interval": [
+    24,
+    100
+   ],
+   "additional_text": "<b>{Ascendancy point 2}, trial 1"
+  },
+  {
+   "id": "AscendancyWitch3Small5",
+   "level_interval": [
+    40,
+    100
+   ],
+   "additional_text": "<b>{Ascendancy point 3}, trial 2"
+  },
+  {
+   "id": "AscendancyWitch3Notable6",
+   "level_interval": [
+    40,
+    100
+   ],
+   "additional_text": "<b>{Ascendancy point 4}, trial 2"
+  },
+  {
+   "id": "AscendancyWitch3Small4",
+   "level_interval": [
+    62,
+    100
+   ],
+   "additional_text": "<b>{Ascendancy point 5}, trial 3"
+  },
+  {
+   "id": "AscendancyWitch3Notable3",
+   "level_interval": [
+    62,
+    100
+   ],
+   "additional_text": "<b>{Ascendancy point 6}, trial 3"
+  },
+  {
+   "id": "AscendancyWitch3Small9",
+   "level_interval": [
+    76,
+    100
+   ],
+   "additional_text": "<b>{Ascendancy point 7}, trial 4"
+  },
+  {
+   "id": "AscendancyWitch3Notable1",
+   "level_interval": [
+    76,
+    100
+   ],
+   "additional_text": "<b>{Ascendancy point 8}, trial 4\nSapphire with energy shield. Its effect is doubled."
+  }
+ ],
+ "skills": [
+  {
+   "id": "Metadata/Items/Gems/SkillGemChaosbolt",
+   "level_interval": [
+    1,
+    64
+   ],
+   "additional_text": "Comes with the wand. Use it on bosses between Essence Drain casts."
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemContagion",
+   "level_interval": [
+    1,
+    53
+   ],
+   "additional_text": "Cast first, on one monster in the pack.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemSwiftAffliction",
+     "additional_text": "Uncut Support Gem level 1"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+     "additional_text": "Uncut Support Gem level 1"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemEssenceDrain",
+   "level_interval": [
+    6,
+    15
+   ],
+   "additional_text": "Cast second, on the same monster.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemSwiftAffliction",
+     "additional_text": "Uncut Support Gem level 1"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemInspiration",
+     "additional_text": "Uncut Support Gem level 1"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemWitheringPresence",
+   "level_interval": [
+    10,
+    15
+   ],
+   "additional_text": "Aura. Put your first Gemcutter's Prisms in it."
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemEssenceDrain",
+   "level_interval": [
+    16,
+    32
+   ],
+   "additional_text": "Cast second, on the same monster.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemSwiftAffliction",
+     "additional_text": "Uncut Support Gem level 1"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemConsideredCasting",
+     "additional_text": "Uncut Support Gem level 2"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemWitheringPresence",
+   "level_interval": [
+    16,
+    45
+   ],
+   "additional_text": "Aura. Put your first Gemcutter's Prisms in it.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistence",
+     "additional_text": "Uncut Support Gem level 1"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemConvalescence",
+   "level_interval": [
+    33,
+    45
+   ],
+   "additional_text": "Aura. Use it when your energy shield is low.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistence",
+     "additional_text": "Uncut Support Gem level 1"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemDespair",
+   "level_interval": [
+    33,
+    45
+   ],
+   "additional_text": "For rares and bosses.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistence",
+     "additional_text": "Uncut Support Gem level 1"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemDarkEffigy",
+   "level_interval": [
+    33,
+    45
+   ],
+   "additional_text": "Totem for bosses.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemControlledDestruction",
+     "additional_text": "Uncut Support Gem level 1"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
+     "additional_text": "Uncut Support Gem level 1"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemEssenceDrain",
+   "level_interval": [
+    33,
+    53
+   ],
+   "additional_text": "Cast second, on the same monster.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo",
+     "additional_text": "Uncut Support Gem level 3"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemConsideredCasting",
+     "additional_text": "Uncut Support Gem level 2"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemAcrimony",
+     "additional_text": "Uncut Support Gem level 2"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemWitheringPresence",
+   "level_interval": [
+    46,
+    53
+   ],
+   "additional_text": "Aura. Put your first Gemcutter's Prisms in it.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+     "additional_text": "Uncut Support Gem level 3"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemClarity",
+     "additional_text": "Uncut Support Gem level 1"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemConvalescence",
+   "level_interval": [
+    46,
+    53
+   ],
+   "additional_text": "Aura. Use it when your energy shield is low.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+     "additional_text": "Uncut Support Gem level 4"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemRavenousSwarm",
+   "level_interval": [
+    46,
+    53
+   ],
+   "additional_text": "Aura. Culls and slows.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+     "additional_text": "Uncut Support Gem level 3"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemDespair",
+   "level_interval": [
+    46,
+    53
+   ],
+   "additional_text": "For rares and bosses.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+     "additional_text": "Uncut Support Gem level 3"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemDarkEffigy",
+   "level_interval": [
+    46,
+    64
+   ],
+   "additional_text": "Totem for bosses.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemControlledDestruction",
+     "additional_text": "Uncut Support Gem level 1"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
+     "additional_text": "Uncut Support Gem level 1"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemArcaneTempoTwo",
+     "additional_text": "Uncut Support Gem level 4"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemRavenousSwarm",
+   "level_interval": [
+    54,
+    64
+   ],
+   "additional_text": "Aura. Culls and slows.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemCullingStrikeTwo",
+     "additional_text": "Uncut Support Gem level 5"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+     "additional_text": "Uncut Support Gem level 3"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemDespair",
+   "level_interval": [
+    54,
+    64
+   ],
+   "additional_text": "For rares and bosses.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+     "additional_text": "Uncut Support Gem level 3"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemHeightenedCurse",
+     "additional_text": "Uncut Support Gem level 5"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemContagion",
+   "level_interval": [
+    54,
+    64
+   ],
+   "additional_text": "Cast first, on one monster in the pack.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemSwiftAffliction",
+     "additional_text": "Uncut Support Gem level 1"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+     "additional_text": "Uncut Support Gem level 1"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemChaosMastery",
+     "additional_text": "Uncut Support Gem level 5"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemEssenceDrain",
+   "level_interval": [
+    54,
+    64
+   ],
+   "additional_text": "Cast second, on the same monster.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo",
+     "additional_text": "Uncut Support Gem level 3"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemConsideredCasting",
+     "additional_text": "Uncut Support Gem level 2"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemAcrimony",
+     "additional_text": "Uncut Support Gem level 2"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemChaosMastery",
+     "additional_text": "Uncut Support Gem level 5"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemWitheringPresence",
+   "level_interval": [
+    54,
+    100
+   ],
+   "additional_text": "Aura. Put your first Gemcutter's Prisms in it.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+     "additional_text": "Uncut Support Gem level 3"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemClarityTwo",
+     "additional_text": "Uncut Support Gem level 4"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemChaosMastery",
+     "additional_text": "Uncut Support Gem level 5"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemConvalescence",
+   "level_interval": [
+    54,
+    100
+   ],
+   "additional_text": "Aura. Use it when your energy shield is low.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+     "additional_text": "Uncut Support Gem level 4"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+     "additional_text": "Uncut Support Gem level 3"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemRavenousSwarm",
+   "level_interval": [
+    65,
+    69
+   ],
+   "additional_text": "Aura. Culls and slows.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemCullingStrikeTwo",
+     "additional_text": "Uncut Support Gem level 5"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMaim",
+     "additional_text": "Uncut Support Gem level 2"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemDespair",
+   "level_interval": [
+    65,
+    69
+   ],
+   "additional_text": "For rares and bosses.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+     "additional_text": "Uncut Support Gem level 3"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
+     "additional_text": "Uncut Support Gem level 4"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemElementalWeakness",
+   "level_interval": [
+    65,
+    69
+   ],
+   "additional_text": "Toads.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemDoedresUndoing",
+     "additional_text": "Lineage support, level 65"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemOverabundanceTwo",
+     "additional_text": "Uncut Support Gem level 4"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemSpellCascade",
+     "additional_text": "Uncut Support Gem level 1"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemControlledDestruction",
+     "additional_text": "Uncut Support Gem level 1"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemElementalWeakness",
+   "level_interval": [
+    65,
+    69
+   ],
+   "additional_text": "Toads. Map links.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemDoedresUndoing",
+     "additional_text": "Lineage support, level 65"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemSpellCascade",
+     "additional_text": "Uncut Support Gem level 1"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemControlledDestruction",
+     "additional_text": "Uncut Support Gem level 1"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
+     "additional_text": "Uncut Support Gem level 4"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemRavenousSwarm",
+   "level_interval": [
+    70,
+    100
+   ],
+   "additional_text": "Aura. Culls and slows.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemCullingStrikeTwo",
+     "additional_text": "Uncut Support Gem level 5"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMaim",
+     "additional_text": "Uncut Support Gem level 2"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+     "additional_text": "Uncut Support Gem level 3"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemDespair",
+   "level_interval": [
+    70,
+    100
+   ],
+   "additional_text": "For rares and bosses.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemHeightenedCurse",
+     "additional_text": "Uncut Support Gem level 5"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+     "additional_text": "Uncut Support Gem level 3"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
+     "additional_text": "Uncut Support Gem level 4"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemElementalWeakness",
+   "level_interval": [
+    70,
+    100
+   ],
+   "additional_text": "Toads. Boss links.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemDoedresUndoing",
+     "additional_text": "Lineage support, level 65"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemOverabundanceTwo",
+     "additional_text": "Uncut Support Gem level 4"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemSpellCascade",
+     "additional_text": "Uncut Support Gem level 1"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemControlledDestruction",
+     "additional_text": "Uncut Support Gem level 1"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
+     "additional_text": "Uncut Support Gem level 1"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemElementalWeakness",
+   "level_interval": [
+    70,
+    100
+   ],
+   "additional_text": "Toads. Map links.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemDoedresUndoing",
+     "additional_text": "Lineage support, level 65"
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemSpellCascade",
+     "additional_text": "Uncut Support Gem level 1"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemControlledDestruction",
+     "additional_text": "Uncut Support Gem level 1"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
+     "additional_text": "Uncut Support Gem level 4"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+     "additional_text": "Uncut Support Gem level 3"
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemEnfeeble",
+   "level_interval": [
+    90,
+    100
+   ],
+   "additional_text": "For bosses. Needs Doedre's Damning.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemHeightenedCurse",
+     "additional_text": "Uncut Support Gem level 5"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+     "additional_text": "Uncut Support Gem level 3"
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
+     "additional_text": "Uncut Support Gem level 4"
+    }
+   ]
+  }
+ ],
+ "inventory_slots": [
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "level_interval": [
+    1,
+    64
+   ],
+   "additional_text": "<unique>{The Wicked Quill}\nGrants Chaos Bolt\n31–41% more spell damage\n+60–100 maximum mana\n+7–13% chaos resistance\nSpells have a 25% chance to inflict Withered on hit",
+   "unique_name": "The Wicked Quill"
+  },
+  {
+   "inventory_id": "Offhand1",
+   "slot_x": 0,
+   "level_interval": [
+    1,
+    5
+   ],
+   "additional_text": "<unique>{Deathrattle}\n+10–20 energy shield\n13–16% more spell damage\n+5–10 Intelligence\n20% chance for energy shield to start recharging on kill",
+   "unique_name": "Deathrattle"
+  },
+  {
+   "inventory_id": "Offhand1",
+   "slot_x": 0,
+   "level_interval": [
+    6,
+    69
+   ],
+   "additional_text": "<unique>{Threaded Light}\n50–70% increased energy shield\n30–40% increased mana regeneration\n8–12% increased spell damage per 10 Spirit",
+   "unique_name": "Threaded Light"
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "slot_x": 0,
+   "level_interval": [
+    1,
+    69
+   ],
+   "additional_text": "<unique>{Ghostwrithe}\n+100 energy shield\n+29–37% chaos resistance\n35% of maximum life converted to energy shield",
+   "unique_name": "Ghostwrithe"
+  },
+  {
+   "inventory_id": "Helm1",
+   "slot_x": 0,
+   "level_interval": [
+    5,
+    45
+   ],
+   "additional_text": "<unique>{Crown of the Victor}\n+1 to level of all skills\nGain 10 life and 10 mana per kill\n10–15% increased rarity of items found",
+   "unique_name": "Crown of the Victor"
+  },
+  {
+   "inventory_id": "Amulet1",
+   "slot_x": 0,
+   "level_interval": [
+    1,
+    29
+   ],
+   "additional_text": "<unique>{The Everlasting Gaze}\n+40–60 maximum mana\n40–60% increased mana regeneration\nZealot's Oath: life regeneration goes to energy shield",
+   "unique_name": "The Everlasting Gaze"
+  },
+  {
+   "inventory_id": "Amulet1",
+   "slot_x": 0,
+   "level_interval": [
+    30,
+    69
+   ],
+   "additional_text": "<unique>{Beacon of Azis}\n+30 Spirit\n+10–15 Spirit\n+60–100 maximum mana",
+   "unique_name": "Beacon of Azis"
+  },
+  {
+   "inventory_id": "Boots1",
+   "slot_x": 0,
+   "level_interval": [
+    11,
+    32
+   ],
+   "additional_text": "<unique>{Wanderlust}\n20% increased movement speed\nSlows don't affect you",
+   "unique_name": "Wanderlust"
+  },
+  {
+   "inventory_id": "Gloves1",
+   "slot_x": 0,
+   "level_interval": [
+    16,
+    69
+   ],
+   "additional_text": "<unique>{Doedre's Tenure}\n100% increased spell damage\n+20–30 energy shield\n+10–15 Intelligence\nSpells take 0.1 seconds longer to cast",
+   "unique_name": "Doedre's Tenure"
+  },
+  {
+   "inventory_id": "Boots1",
+   "slot_x": 0,
+   "level_interval": [
+    65,
+    69
+   ],
+   "additional_text": "<unique>{Windscream}\n15–20% increased movement speed\n50–100% increased energy shield\nCurses have no activation delay\nYou can apply an additional curse\n10–20% faster curse cast speed",
+   "unique_name": "Windscream"
+  },
+  {
+   "inventory_id": "Helm1",
+   "slot_x": 0,
+   "level_interval": [
+    46,
+    69
+   ],
+   "additional_text": "<gold>{Rare, energy shield base}\nEnergy shield, then two resistances"
+  },
+  {
+   "inventory_id": "Boots1",
+   "slot_x": 0,
+   "level_interval": [
+    33,
+    64
+   ],
+   "additional_text": "<gold>{Rare, energy shield base}\n20% movement speed, then resistances"
+  },
+  {
+   "inventory_id": "Belt1",
+   "slot_x": 0,
+   "level_interval": [
+    1,
+    69
+   ],
+   "additional_text": "<gold>{Rare}\nLife, then resistances"
+  },
+  {
+   "inventory_id": "Ring1",
+   "slot_x": 0,
+   "level_interval": [
+    1,
+    69
+   ],
+   "additional_text": "<gold>{Rare}\nLife, then resistances"
+  },
+  {
+   "inventory_id": "Ring2",
+   "slot_x": 0,
+   "level_interval": [
+    1,
+    69
+   ],
+   "additional_text": "<gold>{Rare}\nLife, then resistances"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "level_interval": [
+    65,
+    69
+   ],
+   "additional_text": "<gold>{Rare Critical Wand}\n+1 to Limit for Elemental Skills, from The Runebinder's Alloy\nMore spell damage"
+  },
+  {
+   "inventory_id": "Amulet1",
+   "slot_x": 0,
+   "level_interval": [
+    70,
+    79
+   ],
+   "additional_text": "<gold>{Rare Lunar Amulet}\n<b>{+1 to level of all spell skills}\n+42–51 maximum energy shield\n27–32% increased maximum energy shield\n+21–25% lightning resistance\n<i>{Anoint: Honed Blade}"
+  },
+  {
+   "inventory_id": "Belt1",
+   "slot_x": 0,
+   "level_interval": [
+    70,
+    79
+   ],
+   "additional_text": "<gold>{Rare Fine Belt}\n<b>{+42–51 maximum energy shield}\n+12–15% chaos resistance\n+21–25% cold resistance\n+80–99 maximum life"
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "slot_x": 0,
+   "level_interval": [
+    70,
+    79
+   ],
+   "additional_text": "<gold>{Rare Vile Robe}\n<b>{56–67% increased energy shield}\n+48–60 maximum energy shield\n+12–15% chaos resistance\n+21–25% fire resistance\n<i>{Greater Glacial Rune}\n<i>{Greater Storm Rune}"
+  },
+  {
+   "inventory_id": "Boots1",
+   "slot_x": 0,
+   "level_interval": [
+    70,
+    79
+   ],
+   "additional_text": "<unique>{Windscream}\n15–20% increased movement speed\n50–100% increased energy shield\n+10–20 to Intelligence\nCurse skills have 10–20% increased cast speed\nCurses have no activation delay\nWhispers of Doom\n<i>{Greater Desert Rune}",
+   "unique_name": "Windscream"
+  },
+  {
+   "inventory_id": "Gloves1",
+   "slot_x": 0,
+   "level_interval": [
+    70,
+    79
+   ],
+   "additional_text": "<gold>{Rare Sirenscale Gloves}\n<b>{43–55% increased energy shield}\n+25–30 maximum energy shield\n+21–25% cold resistance\n+21–25% lightning resistance\n<i>{Greater Desert Rune}"
+  },
+  {
+   "inventory_id": "Helm1",
+   "slot_x": 0,
+   "level_interval": [
+    70,
+    79
+   ],
+   "additional_text": "<unique>{Atziri's Disdain}\n+60–100 maximum mana\n10–20% increased rarity of items found\nGain 10–15% of maximum life as extra maximum energy shield\n10% of damage taken bypasses energy shield\n<i>{Greater Glacial Rune}",
+   "unique_name": "Atziri's Disdain"
+  },
+  {
+   "inventory_id": "Ring1",
+   "slot_x": 0,
+   "level_interval": [
+    70,
+    79
+   ],
+   "additional_text": "<gold>{Rare Prismatic Ring}\n<b>{Spells gain 8–12% of damage as extra chaos damage}\n19–23% increased chaos damage\n+12–15% chaos resistance\n+9–11% to all elemental resistances"
+  },
+  {
+   "inventory_id": "Ring2",
+   "slot_x": 0,
+   "level_interval": [
+    70,
+    79
+   ],
+   "additional_text": "<gold>{Rare Prismatic Ring}\n<b>{Spells gain 8–12% of damage as extra chaos damage}\n19–23% increased chaos damage\n+12–15% chaos resistance\n+9–11% to all elemental resistances"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "level_interval": [
+    70,
+    79
+   ],
+   "additional_text": "<gold>{Rare Critical Wand}\n<b>{+1 to Limit for Elemental Skills}\n<b>{+2 to level of all fire, cold or lightning spell skills}\n<b>{27–31% more spell damage}\n19–29% increased Withered magnitude\n30–39% increased mana regeneration rate\n<i>{Hedgewitch Assandra's Rune of Wisdom}"
+  },
+  {
+   "inventory_id": "Offhand1",
+   "slot_x": 0,
+   "level_interval": [
+    70,
+    79
+   ],
+   "additional_text": "<gold>{Rare Tasalian Focus}\n<b>{+1 to level of all spell skills}\n<b>{10–12% more spell damage}\n+12–15% chaos resistance\n+21–25% fire resistance\n<i>{Greater Storm Rune}"
+  },
+  {
+   "inventory_id": "Amulet1",
+   "slot_x": 0,
+   "level_interval": [
+    80,
+    89
+   ],
+   "additional_text": "<gold>{Rare Lunar Amulet}\n<b>{+1 to level of all spell skills}\n27–32% increased maximum energy shield\n+52–61 maximum energy shield\n+12–14% to all elemental resistances\n<i>{Anoint: Honed Blade}"
+  },
+  {
+   "inventory_id": "Belt1",
+   "slot_x": 0,
+   "level_interval": [
+    80,
+    89
+   ],
+   "additional_text": "<gold>{Rare Fine Belt}\n<b>{+52–61 maximum energy shield}\n+26–30% lightning resistance\n+26–30% cold resistance\n+100–119 maximum life"
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "slot_x": 0,
+   "level_interval": [
+    80,
+    89
+   ],
+   "additional_text": "<gold>{Rare Vile Robe}\n<b>{68–79% increased energy shield}\n+61–73 maximum energy shield\n+13–17% to lightning and chaos resistances\n+16–19% chaos resistance\n<i>{Stoat Idol}\n<i>{Greater Iron Rune}"
+  },
+  {
+   "inventory_id": "Boots1",
+   "slot_x": 0,
+   "level_interval": [
+    80,
+    89
+   ],
+   "additional_text": "<unique>{Windscream}\n15–20% increased movement speed\n50–100% increased energy shield\n+10–20 to Intelligence\nCurse skills have 10–20% increased cast speed\nCurses have no activation delay\nWhispers of Doom\n<i>{Greater Desert Rune}",
+   "unique_name": "Windscream"
+  },
+  {
+   "inventory_id": "Gloves1",
+   "slot_x": 0,
+   "level_interval": [
+    80,
+    89
+   ],
+   "additional_text": "<gold>{Rare Sirenscale Gloves}\n<b>{56–67% increased energy shield}\n+31–35 maximum energy shield\n+13–17% to fire and chaos resistances\n+26–30% fire resistance\n<i>{Fenumus' Rune of Draining}"
+  },
+  {
+   "inventory_id": "Helm1",
+   "slot_x": 0,
+   "level_interval": [
+    80,
+    89
+   ],
+   "additional_text": "<unique>{Atziri's Disdain}\n+60–100 maximum mana\n10–20% increased rarity of items found\nGain 10–15% of maximum life as extra maximum energy shield\n10% of damage taken bypasses energy shield\n<i>{Greater Glacial Rune}",
+   "unique_name": "Atziri's Disdain"
+  },
+  {
+   "inventory_id": "Ring1",
+   "slot_x": 0,
+   "level_interval": [
+    80,
+    89
+   ],
+   "additional_text": "<gold>{Rare Prismatic Ring}\n<b>{Spells gain 8–12% of damage as extra chaos damage}\n24–28% increased chaos damage\n+16–19% chaos resistance\n+9–11% to all elemental resistances"
+  },
+  {
+   "inventory_id": "Ring2",
+   "slot_x": 0,
+   "level_interval": [
+    80,
+    89
+   ],
+   "additional_text": "<gold>{Rare Prismatic Ring}\n<b>{Spells gain 8–12% of damage as extra chaos damage}\n24–28% increased chaos damage\n+16–19% chaos resistance\n+9–11% to all elemental resistances"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "level_interval": [
+    80,
+    89
+   ],
+   "additional_text": "<gold>{Rare Critical Wand}\n<b>{+1 to Limit for Elemental Skills}\n<b>{+2 to level of all fire, cold or lightning spell skills}\n<b>{32–36% more spell damage}\n19–29% increased Withered magnitude\n40–49% increased mana regeneration rate\n<i>{Hedgewitch Assandra's Rune of Wisdom}"
+  },
+  {
+   "inventory_id": "Offhand1",
+   "slot_x": 0,
+   "level_interval": [
+    80,
+    89
+   ],
+   "additional_text": "<gold>{Rare Tasalian Focus}\n<b>{+1 to level of all spell skills}\n<b>{13–15% more spell damage}\n+26–30% cold resistance\n+26–30% lightning resistance\n<i>{Greater Desert Rune}"
+  },
+  {
+   "inventory_id": "Amulet1",
+   "slot_x": 0,
+   "level_interval": [
+    90,
+    94
+   ],
+   "additional_text": "<gold>{Rare Lunar Amulet}\n<b>{+2 to level of all spell skills}\n<b>{+1 to level of all skills}\n+62–70 maximum energy shield\n33–38% increased maximum energy shield\n35–41% increased spell damage\n<i>{Anoint: Honed Blade}"
+  },
+  {
+   "inventory_id": "Belt1",
+   "slot_x": 0,
+   "level_interval": [
+    90,
+    94
+   ],
+   "additional_text": "<gold>{Rare Fine Belt}\n<b>{+62–70 maximum energy shield}\n+13–17% to cold and chaos resistances\n+31–35% fire resistance\n+90–104 maximum mana\n+120–139 maximum life"
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "slot_x": 0,
+   "level_interval": [
+    90,
+    94
+   ],
+   "additional_text": "<gold>{Rare Vile Robe}\n<b>{80–91% increased energy shield}\n<b>{+21–25 maximum energy shield, 33–38% increased energy shield}\n+74–80 maximum energy shield\n+31–35% lightning resistance\n+31–35% cold resistance\n<i>{Greater Iron Rune}\n<i>{Stoat Idol}"
+  },
+  {
+   "inventory_id": "Boots1",
+   "slot_x": 0,
+   "level_interval": [
+    90,
+    94
+   ],
+   "additional_text": "<unique>{Windscream}\n15–20% increased movement speed\n50–100% increased energy shield\n+10–20 to Intelligence\nCurse skills have 10–20% increased cast speed\nCurses have no activation delay\nWhispers of Doom\n<i>{Greater Desert Rune}\n<i>{Greater Storm Rune}",
+   "unique_name": "Windscream"
+  },
+  {
+   "inventory_id": "Flask1",
+   "slot_x": 1,
+   "level_interval": [
+    90,
+    94
+   ],
+   "additional_text": "<unique>{Lavianga's Spirits}\nThis flask cannot be used but applies its effect constantly\n72% reduced amount recovered",
+   "unique_name": "Lavianga's Spirits"
+  },
+  {
+   "inventory_id": "Gloves1",
+   "slot_x": 0,
+   "level_interval": [
+    90,
+    94
+   ],
+   "additional_text": "<gold>{Rare Sirenscale Gloves}\n<b>{68–79% increased energy shield}\n<b>{33–38% increased energy shield, +33–41 maximum life}\n+42–47 maximum energy shield\n+31–35% lightning resistance\n+31–35% cold resistance\n<i>{Fenumus' Rune of Draining}"
+  },
+  {
+   "inventory_id": "Helm1",
+   "slot_x": 0,
+   "level_interval": [
+    90,
+    94
+   ],
+   "additional_text": "<unique>{The Vertex}\nHas no attribute requirements\n100–150% increased evasion and energy shield\n+5 to level of all curse skills\n+13–17% chaos resistance\nSkill gems have no attribute requirements\n<i>{Tacati's Soul Core of Affliction}",
+   "unique_name": "The Vertex"
+  },
+  {
+   "inventory_id": "Ring1",
+   "slot_x": 0,
+   "level_interval": [
+    90,
+    94
+   ],
+   "additional_text": "<unique>{Doedre's Damning}\n+5–15% to all elemental resistances\nGain 5 mana per enemy killed\nYou can apply an additional curse",
+   "unique_name": "Doedre's Damning"
+  },
+  {
+   "inventory_id": "Ring2",
+   "slot_x": 0,
+   "level_interval": [
+    90,
+    94
+   ],
+   "additional_text": "<gold>{Rare Prismatic Ring}\n<b>{Spells gain 8–12% of damage as extra chaos damage}\n29–34% increased chaos damage\n+20–23% chaos resistance\n+12–14% to all elemental resistances\n+125–149 maximum mana"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "level_interval": [
+    90,
+    94
+   ],
+   "additional_text": "<gold>{Rare Critical Wand}\n<b>{+1 to Limit for Elemental Skills}\n<b>{+2 to level of all spell skills}\n<b>{+3 to level of all fire, cold or lightning spell skills}\n<b>{42–46% more spell damage}\n19–29% increased Withered magnitude\n13–18% increased curse magnitudes\n<i>{Jiquani's Soul Core of Malediction}\n<i>{Hedgewitch Assandra's Rune of Wisdom}"
+  },
+  {
+   "inventory_id": "Offhand1",
+   "slot_x": 0,
+   "level_interval": [
+    90,
+    94
+   ],
+   "additional_text": "<gold>{Rare Tasalian Focus}\n<b>{+1 to level of all spell skills}\n<b>{16–17% more spell damage}\n68–79% increased energy shield\n+13–17% to cold and chaos resistances\n+31–35% fire resistance\n<i>{Soul Core of Tacati}"
+  },
+  {
+   "inventory_id": "Amulet1",
+   "slot_x": 0,
+   "level_interval": [
+    95,
+    100
+   ],
+   "additional_text": "<gold>{Rare Lunar Amulet}\n<b>{+1 to level of all skills}\n<b>{+3 to level of all spell skills}\n45–50% increased maximum energy shield\n42–48% increased spell damage\n+17–18% to all elemental resistances\n+20% maximum quality\n<i>{Anoint: Burnout}"
+  },
+  {
+   "inventory_id": "Belt1",
+   "slot_x": 0,
+   "level_interval": [
+    95,
+    100
+   ],
+   "additional_text": "<gold>{Rare Fine Belt}\n<b>{+80–89 maximum energy shield}\n50–55% increased spell damage during any flask effect\n17–19% increased cast speed during any mana flask effect\n+13–17% to cold and chaos resistances\n+41–45% cold resistance\n+105–124 maximum mana"
+  },
+  {
+   "inventory_id": "BodyArmour1",
+   "slot_x": 0,
+   "level_interval": [
+    95,
+    100
+   ],
+   "additional_text": "<gold>{Rare Vile Robe}\n<b>{101–110% increased energy shield}\n<b>{+26–30 maximum energy shield, 39–42% increased energy shield}\n+91–96 maximum energy shield\n+13–17% to lightning and chaos resistances\n+41–45% fire resistance\n+41–45% lightning resistance\n<i>{Perfect Iron Rune}\n<i>{Stoat Idol}"
+  },
+  {
+   "inventory_id": "Boots1",
+   "slot_x": 0,
+   "level_interval": [
+    95,
+    100
+   ],
+   "additional_text": "<unique>{Windscream}\n15–20% increased movement speed\n50–100% increased energy shield\n+10–20 to Intelligence\nCurse skills have 10–20% increased cast speed\nCurses have no activation delay\nWhispers of Doom\n<i>{Kurgal's Gaze}\n<i>{Farrul's Rune of the Chase}",
+   "unique_name": "Windscream"
+  },
+  {
+   "inventory_id": "Flask1",
+   "slot_x": 1,
+   "level_interval": [
+    95,
+    100
+   ],
+   "additional_text": "<unique>{Lavianga's Spirits}\nThis flask cannot be used but applies its effect constantly\n72% reduced amount recovered",
+   "unique_name": "Lavianga's Spirits"
+  },
+  {
+   "inventory_id": "Gloves1",
+   "slot_x": 0,
+   "level_interval": [
+    95,
+    100
+   ],
+   "additional_text": "<gold>{Rare Sirenscale Gloves}\n<b>{39–42% increased energy shield, +42–49 maximum life}\n<b>{92–100% increased energy shield}\n25–35% increased Withered magnitude\n+48–60 maximum energy shield\n22–29% increased curse magnitudes\n+13–17% to lightning and chaos resistances\n<i>{Fenumus' Rune of Draining}\n<i>{Katla's Gloom}"
+  },
+  {
+   "inventory_id": "Helm1",
+   "slot_x": 0,
+   "level_interval": [
+    95,
+    100
+   ],
+   "additional_text": "<unique>{The Vertex}\nHas no attribute requirements\n100–150% increased evasion and energy shield\n+5 to level of all curse skills\n+13–17% chaos resistance\nSkill gems have no attribute requirements\n<i>{Idol of Egrin}\n<i>{Tacati's Soul Core of Affliction}",
+   "unique_name": "The Vertex"
+  },
+  {
+   "inventory_id": "Ring1",
+   "slot_x": 0,
+   "level_interval": [
+    95,
+    100
+   ],
+   "additional_text": "<unique>{Doedre's Damning}\n+5–15% to all elemental resistances\nGain 5 mana per enemy killed\nYou can apply an additional curse",
+   "unique_name": "Doedre's Damning"
+  },
+  {
+   "inventory_id": "Ring2",
+   "slot_x": 0,
+   "level_interval": [
+    95,
+    100
+   ],
+   "additional_text": "<gold>{Rare Breach Ring}\n<b>{Spells gain 8–12% of damage as extra chaos damage}\n35–39% increased spell damage\n19–20% increased cast speed\n10–12% increased curse magnitudes\n+15–16% to all elemental resistances\n+41–45% fire resistance"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "level_interval": [
+    95,
+    100
+   ],
+   "additional_text": "<gold>{Rare Critical Wand}\n<b>{+1 to Limit for Elemental Skills}\n<b>{+4 to level of all fire, cold or lightning spell skills}\n<b>{33–37% more spell damage, minions deal 55–64% increased damage}\n<b>{52–57% more spell damage}\n31–37% increased Withered magnitude\n19–25% increased curse magnitudes\n<i>{Fenumus' Rune of Agony}\n<i>{Jiquani's Soul Core of Malediction}"
+  },
+  {
+   "inventory_id": "Offhand1",
+   "slot_x": 0,
+   "level_interval": [
+    95,
+    100
+   ],
+   "additional_text": "<gold>{Rare Tasalian Focus}\n<b>{20–21% more spell damage}\n92–100% increased energy shield\n+81–90 maximum energy shield\n25–27% increased cast speed\n+13–17% to cold and chaos resistances\n60–69% increased mana regeneration rate\n<i>{Perfect Iron Rune}"
+  },
+  {
+   "inventory_id": "Flask1",
+   "slot_x": 2,
+   "level_interval": [
+    95,
+    100
+   ],
+   "additional_text": "<unique>{Nascent Hope}\nEnergy shield starts recharging when you become frozen",
+   "unique_name": "Nascent Hope"
+  }
+ ]
+}

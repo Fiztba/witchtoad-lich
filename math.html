@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Math - Witchtoad Lich</title>
+<meta name="description" content="Damage and defense calculations for the Witchtoad Lich: one toad step by step, curse levels, Withered breakpoints, ES bypass, how the tree was made and what hasn&#x27;t been tested in game.">
+<link rel="canonical" href="https://fiztba.github.io/witchtoad-lich/math.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Math - Witchtoad Lich">
+<meta property="og:description" content="Damage and defense calculations for the Witchtoad Lich: one toad step by step, curse levels, Withered breakpoints, ES bypass, how the tree was made and what hasn&#x27;t been tested in game.">
+<meta property="og:url" content="https://fiztba.github.io/witchtoad-lich/math.html">
+<meta property="og:image" content="https://fiztba.github.io/witchtoad-lich/assets/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/toad.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top"><a class="mark" href="index.html"><svg viewBox="-60 -110 120 120" aria-hidden="true"><path class="ti" d="M-60 10C-62 -20 -55 -45 -52 -60A17 18 0 0 1 -30 -96C-15 -104 15 -104 30 -96A17 18 0 0 1 52 -60C55 -45 62 -20 60 10Z"/><path class="tl" d="M-31 -78a12 13 0 1 0 -24 0a12 13 0 1 0 24 0ZM55 -78a12 13 0 1 0 -24 0a12 13 0 1 0 24 0Z"/><path class="ti" d="M-38 -78a5 6 0 1 0 -10 0a5 6 0 1 0 10 0ZM48 -78a5 6 0 1 0 -10 0a5 6 0 1 0 10 0Z"/><path class="tl" d="M-40 -46C-22 -30 22 -30 40 -46C24 -25 -24 -25 -40 -46Z"/></svg>Witchtoad Lich</a><nav aria-label="Pages"><a href="index.html">Overview</a><a href="leveling.html">Leveling</a><a href="tree.html">Passive tree</a><a href="gear.html">Gems and gear</a><a href="math.html" aria-current=page>Math</a></nav></div>
+<main id="main">
+<div class="frame">
+<nav class="side" aria-label="On this page"><ol><li><a href="#one-toad">Damage of one toad</a></li><li><a href="#how-many">Toads per second</a></li><li><a href="#curse-levels">Why not Despair?</a></li><li><a href="#withered">Withered breakpoints</a></li><li><a href="#bypass">ES bypass</a></li><li><a href="#enfeeble">Enfeeble</a></li><li><a href="#normal-monsters">Toads per normal monster</a></li><li><a href="#search">How the tree was made</a></li><li><a href="#pob">Custom mods in the PoB</a></li><li><a href="#untested">Not tested in game</a></li><li><a href="#rejected">Other options</a></li><li><a href="#ladder">Ladder comparison</a></li><li><a href="#sources">Sources</a></li></ol></nav>
+<div class="text">
+<header>
+<h1>Math</h1>
+<p class="lead">Everything here uses patch 1.0.1 data from Path of Building 2 v0.28.0. You don't need any of it to play the build.</p>
+</header>
+
+<section id="one-toad">
+<h2>Damage of one toad</h2>
+<p>Endgame set, level 90, against a pinnacle boss with your curses and ten stacks of Withered.</p>
+<div class="scroll"><table class="one"><thead><tr><th>Source</th><th>Value</th><th class="n">Multiplier</th><th class="n">Damage</th></tr></thead><tbody><tr><td>Dark Consequences, level 40</td><td>3,246 to 6,029</td><td class="n"></td><td class="n">4,638</td></tr><tr><td>Increased damage (tree, gear, jewels)</td><td>715%</td><td class="n">× 8.15</td><td class="n">37,796</td></tr><tr><td>Controlled Destruction and Concentrated Area</td><td>30% more each</td><td class="n">× 1.69</td><td class="n">63,875</td></tr><tr><td>Wand and focus</td><td>44% and 17% more</td><td class="n">× 1.68</td><td class="n">107,616</td></tr><tr><td>Damage as extra chaos (Necromantic Conduit 30, Pure Chaos 13, ring 10, Heart of the Well 10)</td><td>63%</td><td class="n">× 1.63</td><td class="n">175,414</td></tr><tr><td>Chaos resistance of the cursed boss</td><td>−66%</td><td class="n">× 1.66</td><td class="n">291,187</td></tr><tr><td>10 stacks of Withered</td><td>11% each</td><td class="n">× 2.10</td><td class="n">611,493</td></tr></tbody></table></div>
+<p>PoB shows 609,752, the difference is rounding. The boss's −66% chaos resistance is −58% from Despair, −5% from <span class="r">Tacati's Soul Core of Affliction</span> in the helmet and −3% from <span class="k" data-t="void">Void</span>. Curses are half as strong on bosses, and that's already in the −58%. Pure Chaos normally gives 11%, a Time-Lost Sapphire raises it to 13%.</p>
+</section>
+
+<section id="how-many">
+<h2>Toads per second</h2>
+<p>A puddle spawns a toad every 0.25 seconds and holds up to four. With a boss in range they jump immediately. That's four toads per second from every puddle.</p>
+<p>You get two puddles from <span class="g" data-t="doedres-undoing">Doedre's Undoing</span>, one from <span class="g" data-t="overabundance-ii">Overabundance II</span> and one from the wand. That's 16 toads per second, and 16 × 609,752 is the 9.76M in the tables. The Min-max set has a fifth puddle from Moderate Liturgy on <span class="u" data-t="pale-sovereigns-demand">Pale Sovereign's Demand</span>.</p>
+</section>
+
+<section id="curse-levels">
+<h2>Why not Despair?</h2>
+<p>Both curses on the same character, in the Endgame set:</p>
+<div class="scroll"><table><thead><tr><th>Source</th><th class="n">Elemental Weakness</th><th class="n">Despair</th></tr></thead><tbody><tr><td>Level 20 gem</td><td class="n">20</td><td class="n">20</td></tr><tr><td>The Vertex</td><td class="n">5</td><td class="n">5</td></tr><tr><td>Wand, fire, cold or lightning spell skills</td><td class="n">3</td><td class="n">–</td></tr><tr><td>Wand, all spell skills</td><td class="n">2</td><td class="n">2</td></tr><tr><td>Wand sockets, Soul Core of Malediction and Rune of Wisdom</td><td class="n">2</td><td class="n">2</td></tr><tr><td>Focus, all spell skills</td><td class="n">1</td><td class="n">1</td></tr><tr><td>Amulet, all spell skills and all skills</td><td class="n">3</td><td class="n">3</td></tr><tr><td>Prism of Belief</td><td class="n">3</td><td class="n">–</td></tr><tr><td>Endless Blizzard on the tree</td><td class="n">1</td><td class="n">–</td></tr><tr><td><b>Total</b></td><td class="n"><b>40</b></td><td class="n"><b>33</b></td></tr></tbody></table></div>
+<p>Above level 30, each level of <span class="k" data-t="dark-consequences">Dark Consequences</span> is about 16% more damage. Seven levels are 2.8 times the damage. You also keep Despair free for lowering chaos resistance.</p>
+</section>
+
+<section id="withered">
+<h2>Withered breakpoints</h2>
+<div class="scroll"><table><thead><tr><th>Increased Withered magnitude</th><th class="n">0%</th><th class="n">20%</th><th class="n">40%</th><th class="n">60%</th><th class="n">80%</th><th class="n">100%</th><th class="n">120%</th><th class="n">140%</th></tr></thead><tbody><tr><td>Increased damage taken per stack</td><td class="n">5%</td><td class="n">6%</td><td class="n">7%</td><td class="n">8%</td><td class="n">9%</td><td class="n">10%</td><td class="n">11%</td><td class="n">12%</td></tr></tbody></table></div>
+<p>Magnitude only counts in full steps of 20%. Going from 119% to 120% is a step, going from 120% to 139% does nothing. The gear sets are at 40, 80, 104, 122 and 144%.</p>
+</section>
+
+<section id="bypass">
+<h2>ES bypass</h2>
+<div class="scroll"><table><thead><tr><th>Bypass</th><th class="n">0%</th><th class="n">10%</th><th class="n">15%</th><th class="n">20%</th><th class="n">30%</th></tr></thead><tbody><tr><td>12,124 ES can take</td><td class="n">12,124</td><td class="n">13,471</td><td class="n">14,264</td><td class="n">15,155</td><td class="n">17,320</td></tr></tbody></table></div>
+<p>This is without resistances and Enfeeble. With both, PoB shows 58,098 EHP for the same character.</p>
+</section>
+
+<section id="enfeeble">
+<h2>Enfeeble</h2>
+<div class="scroll"><table><thead><tr><th>Gear</th><th class="n">Enfeeble level with gear</th><th class="n">Less boss damage</th><th class="n">EHP without</th><th class="n">EHP with</th></tr></thead><tbody><tr><td>Midgame with Doedre's Damning</td><td class="n">21</td><td class="n">26%</td><td class="n">28,086</td><td class="n">37,962</td></tr><tr><td>Endgame</td><td class="n">33</td><td class="n">36%</td><td class="n">37,110</td><td class="n">58,098</td></tr><tr><td>Min-max</td><td class="n">31</td><td class="n">44%</td><td class="n">52,274</td><td class="n">93,519</td></tr></tbody></table></div>
+<p>A level 33 Enfeeble lowers a monster's damage by 35%. Heightened Curse, quality, the wand and the curse nodes on the tree double that, and a boss halves it again. On rares your curses are 30% weaker.</p>
+<p>You pay for it with a ring slot. In the Endgame set that's 10% less damage for 57% more EHP.</p>
+</section>
+
+<section id="normal-monsters">
+<h2>Toads per normal monster</h2>
+<p>Map links, no Despair, and no life mods on the map:</p>
+<div class="scroll"><table><thead><tr><th>Gear</th><th class="n">Area level</th><th class="n">Monster life</th><th class="n">First toad</th><th class="n">With one Withered</th><th class="n">Toads to kill</th></tr></thead><tbody><tr><td>Swap</td><td class="n">65</td><td class="n">6,555</td><td class="n">5,730</td><td class="n">6,132</td><td class="n">2</td></tr><tr><td>First maps</td><td class="n">70</td><td class="n">11,148</td><td class="n">10,915</td><td class="n">11,897</td><td class="n">2</td></tr><tr><td>Midgame</td><td class="n">79</td><td class="n">24,852</td><td class="n">17,732</td><td class="n">19,506</td><td class="n">2</td></tr><tr><td>Endgame</td><td class="n">82</td><td class="n">32,956</td><td class="n">136,398</td><td class="n">151,402</td><td class="n">1</td></tr><tr><td>Min-max</td><td class="n">82</td><td class="n">32,956</td><td class="n">278,738</td><td class="n">310,294</td><td class="n">1</td></tr></tbody></table></div>
+</section>
+
+<section id="search">
+<h2>How the tree was made</h2>
+<p>The level 95 tree came first. I had a script try combinations of passives, jewels, gear and anoints for the best mix of DPS, EHP and mana, then rebuilt the winners in PoB. Whether the gear was cheap or perfect, and whether I asked for more damage or more defense, it kept coming back to the same 118 passives. The runs that didn't had a few nodes moved for 1% or less.</p>
+<p>The leveling order came out of a second script that looks for the best damage and EHP over all levels from 2 to 100 without refunding anything.</p>
+<p>The rares in the gear sets only use mods that can roll on that base at that item level, and all rolls are average. That includes the Min-max set.</p>
+</section>
+
+<section id="pob">
+<h2>Custom mods in the PoB</h2>
+<p>PoB 0.28.0 doesn't support these yet. They're typed in on the Configuration tab:</p>
+<ul>
+<li><span class="k" data-t="crystalline-phylactery">Crystalline Phylactery</span> doubles its jewel, but PoB only counts it once. The jewel's mods are listed a second time.</li>
+<li>The fifth puddle from Moderate Liturgy on Pale Sovereign's Demand.</li>
+<li>Spell damage "during any flask effect" on the Min-max belt, because Lavianga's Spirits is always active.</li>
+</ul>
+</section>
+
+<section id="untested">
+<h2>Not tested in game</h2>
+<p>I haven't played the build yet. The numbers come from PoB and the game data, and these are the parts most likely to be off:</p>
+<div class="scroll"><table>
+<thead><tr><th>What</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>16 toads per second</td><td>That's the maximum from the gem text, with every toad jumping right away.</td></tr>
+<tr><td>Overlapping puddles</td><td>Nothing in the text says that puddles on the same spot share a limit. They count in full here.</td></tr>
+<tr><td>Sigil of Power</td><td>The 30 to 40% assumes you never leave the circle.</td></tr>
+<tr><td>Dark Effigy</td><td>It should be 25 to 33% more damage on campaign bosses if it counts Essence Drain and Contagion separately. The leveling numbers don't include it.</td></tr>
+<tr><td>Planner file</td><td>Written from GGG's documentation. I haven't opened it in the client yet.</td></tr>
+<tr><td>Prices</td><td>There's no price data for the +3 Prism, the corrupted Vertex or rares.</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="rejected">
+<h2>Other options</h2>
+<p>I tried these in PoB and left them out.</p>
+<div class="scroll"><table>
+<thead><tr><th>Option</th><th>Result</th></tr></thead>
+<tbody>
+<tr><td>Staff instead of wand and focus</td><td>4 to 15% less damage with similar mods and about 25% less EHP. The Runebinder's Alloy doesn't add a puddle to staves. Most ladder Liches use one, probably for Sigil of Power, but that also works from <a href="gear.html#sigil">the second weapon set</a>.</td></tr>
+<tr><td>Chaos Attunement for Spell Cascade</td><td>11 to 12% more damage, but only one puddle per cast, so twice the casts and mana.</td></tr>
+<tr><td>Imminent Doom for Spell Cascade</td><td>3 to 4% more damage at the cast rate your mana allows, and puddles last 60% shorter.</td></tr>
+<tr><td>Mysticism</td><td>20% more spell damage at full ES, but it makes spells cost ES, so your own cast turns it off.</td></tr>
+<tr><td>Her Declaration</td><td>About 5% damage for 30 Spirit. An aura is better.</td></tr>
+<tr><td>Whispers of Doom (tree)</td><td>Windscream gives you the same keystone.</td></tr>
+<tr><td>Darkness Enthroned</td><td>About 8% worse than a good rare belt.</td></tr>
+<tr><td>Blasphemy with Temporal Chains</td><td>Popular on the ladder. Costs you Convalescence and Ravenous Swarm, and a pinnacle boss is only slowed by 12 to 26%. Self-cast Enfeeble cuts a boss's damage by 26 to 44%. Still a good option for maps.</td></tr>
+<tr><td>Moderate Bewitchment on Pale Sovereign's Demand</td><td>A third curse without the ring instead of the fifth puddle. About 10% less damage and 10% more EHP than the Min-max set. Either is fine.</td></tr>
+<tr><td>Ming's Heart, Veilpiercer</td><td>5 to 10% worse than rares with the right mods.</td></tr>
+<tr><td>Event Horizon anoint</td><td>Slightly more damage in PoB. It costs 3% of your ES whenever you use a chaos skill, and if toads count for that, you're dead in two seconds.</td></tr>
+<tr><td>From Nothing, Against the Darkness</td><td>Neither made it into the tree.</td></tr>
+<tr><td>Liminal Coil</td><td>Tested on nine ladder builds, no gain on average. You'd also lose the puddle from The Runebinder's Alloy.</td></tr>
+<tr><td>Solus Ipse</td><td>Lets your other curses spawn toads too, for two to three times the casts. It takes the helmet slot, so no Vertex.</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="ladder">
+<h2>Ladder comparison</h2>
+<p>The gray dots on the overview are 14 Liches from the trade league, level 94 to 98, that use toads as their main skill. They come from the first 60 places of <a href="https://poe.ninja/poe2/builds/conquerorsofwraeclast?class=Lich&amp;sort=dps">poe.ninja's DPS list for Liches</a> on December 24, 2026, out of about 2,200 Liches at level 90 or higher. I loaded all of them in the same PoB version with the same boss settings and added the doubled Phylactery jewel for them too.</p>
+<p>12 of them use a staff, the other two a wand and focus like this build. 13 have Sigil of Power, seven of those in the second weapon set. PoB counts it with one stage. My own numbers don't include it.</p>
+<p>First place isn't included because the import is broken. Second place and a few others are melee sword builds. The best of those shows 18.5M with full rage and all charges up.</p>
+</section>
+
+<section id="sources">
+<h2>Sources</h2>
+<ul>
+<li><a href="https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2">Path of Building 2</a> v0.28.0 for damage, defenses, gems and items</li>
+<li><a href="https://poe.ninja/poe2/builds/conquerorsofwraeclast">poe.ninja</a> for prices and ladder characters</li>
+<li>GGG's <a href="https://webcdn.pathofexile.com/forum/view-thread/3750348">patch notes</a> and <a href="https://www.pathofexile.com/developer/docs/game">build planner documentation</a></li>
+<li><a href="https://poe2db.tw/us/Waystones">poe2db</a> for map mods</li>
+<li>Quest rewards from <a href="https://pathofexile2guide.com/permanent-bonuses/">pathofexile2guide.com</a>, <a href="https://poexile.com/campaign/">poexile.com</a> and havoc616's <a href="https://maxroll.gg/poe2/build-guides/essence-drain-lich-leveling-build-guide">leveling guide on Maxroll</a></li>
+</ul>
+</section>
+
+<p class="next"><a href="gear.html">Gems and gear</a><a href="index.html">Overview</a></p>
+</div>
+</div>
+</main>
+<footer>
+<p>Patch 1.0.1. Numbers from Path of Building 2 v0.28.0, prices from poe.ninja on December 25, 2026. The build <a href="math.html#untested">hasn't been tested in game</a> yet.</p>
+<p>Fan site, not affiliated with Grinding Gear Games. Fonts: <a href="assets/OFL-alegreya-sc.txt">Alegreya SC</a> and <a href="assets/OFL-fira-sans.txt">Fira Sans</a>, SIL Open Font License.</p>
+</footer>
+<script>
+var TERMS={"doedres-undoing":["Doedre's Undoing","Lineage support gem, 5 Intelligence",["The curse becomes a puddle that spawns a toad every 0.25 seconds, up to four. You can have two puddles. Needs level 65."]],"elemental-weakness":["Elemental Weakness","Skill gem, level 22",["Curse. Lowers elemental resistances, which this build doesn't use. The toads get their level from it."]],"essence-drain":["Essence Drain","Skill gem, level 6",["Projectile that applies strong chaos damage over time for four seconds."]],"contagion":["Contagion","Skill gem",["Chaos damage over time on one enemy. When it dies, Contagion spreads to everything nearby and takes Essence Drain and your curses with it. Each spread adds 100% more damage, up to 300%."]],"eternal-life":["Eternal Life","",["Lich notable. Your life can't change while you have energy shield."]],"the-vertex":["The Vertex","Unique helmet, level 33",["Skill gems have no attribute requirements (some have this for equipment instead)","100–150% increased energy shield","+13–17% chaos resistance","Can be corrupted with +3–5 to level of all curse skills"]],"chaos-bolt":["Chaos Bolt","Skill gem",["Comes with Withered Wands and Critical Wands. No mana cost. Hits apply Withered."]],"soulless-form":["Soulless Form","",["Lich notable. 10% of damage bypasses energy shield. Mana regeneration is based on maximum life."]],"despair":["Despair","Skill gem, level 31",["Curse. Lowers chaos resistance."]],"dark-effigy":["Dark Effigy","Skill gem, level 31",["Totem, lasts eight seconds. Attacks enemies affected by your chaos damage over time."]],"necromantic-conduit":["Necromantic Conduit","",["Lich notable. 30% of damage as extra chaos while you're not on low mana. You lose 5% of maximum mana per second."]],"crystalline-phylactery":["Crystalline Phylactery","",["Lich notable. A socket that doubles the effect of a non-unique jewel. Skills cost 50% more mana while you have no energy shield."]],"enfeeble":["Enfeeble","Skill gem, level 6",["Curse. Enemies deal less damage. Curses are half as strong on bosses and 30% weaker on rares."]],"dark-consequences":["Dark Consequences","",["The explosion of a Witchtoad. Has the same level as the curse that spawned it."]],"prism-of-belief":["Prism of Belief","Unique jewel",["+1–3 to level of one random skill","You want: +3 Elemental Weakness"]],"withering-presence":["Withering Presence","Skill gem, level 10",["Aura, 30 Spirit. Enemies near you keep gaining stacks of Withered."]],"withered":["Withered","",["Debuff, up to ten stacks. Each stack is 5% increased damage over time taken. With Withering Disintegration it also applies to chaos hits."]],"withering-disintegration":["Withering Disintegration","Keystone, step 87",["Withered you inflict also increases chaos hit damage taken","You deal no damage over time"]],"heavy-buffer":["Heavy Buffer","Notable, step 44",["40% increased maximum energy shield","5% of damage taken bypasses energy shield"]],"atziris-disdain":["Atziri's Disdain","Unique helmet, level 40, about 1 Exalted",["+60–100 maximum mana","Gain 10–15% of maximum life as energy shield","10% of damage taken bypasses energy shield"]],"doedres-damning":["Doedre's Damning","Unique ring, about 2 Exalted",["You can apply an additional curse","+5–15% to all elemental resistances","+20–30 maximum mana","Gain 1–10 mana per kill"]],"convalescence":["Convalescence","Skill gem, level 10",["30 Spirit. Use it to start your energy shield recharge immediately. Damage can't interrupt it for 5 to 11 seconds, depending on your supports. Doesn't work at full energy shield."]],"swift-affliction-i":["Swift Affliction I","Support gem, level 1, 5 Dexterity",["30% more damage over time, 20% less duration."]],"magnified-area-i":["Magnified Area I","Support gem, level 1, 5 Intelligence",["35% increased area. Costs 30% more mana."]],"efficiency-i":["Efficiency I","Support gem, level 1, 5 Strength",["30% less mana cost."]],"prolonged-duration-i":["Prolonged Duration I","Support gem, level 1, 5 Strength",["30% more duration."]],"considered-casting":["Considered Casting","Support gem, level 2, 5 Intelligence",["35% more spell damage, 15% less cast speed."]],"controlled-destruction":["Controlled Destruction","Support gem, level 1, 5 Intelligence",["30% more hit damage, no critical hits."]],"concentrated-area":["Concentrated Area","Support gem, level 1, 5 Intelligence",["30% more area damage in half the area."]],"swift-affliction-ii":["Swift Affliction II","Support gem, level 3, 5 Dexterity",["30% more damage over time, 10% less duration."]],"acrimony":["Acrimony","Support gem, level 2, 5 Intelligence",["20% more damage over time. The target can't regenerate life."]],"prolonged-duration-ii":["Prolonged Duration II","Support gem, level 3, 5 Strength",["35% more duration."]],"clarity-i":["Clarity I","Support gem, level 1, 5 Intelligence",["30% increased mana regeneration while the aura is on. +10 Spirit cost."]],"cooldown-recovery-ii":["Cooldown Recovery II","Support gem, level 4, 5 Dexterity",["40% increased cooldown recovery."]],"ravenous-swarm":["Ravenous Swarm","Skill gem, level 10",["30 Spirit. Up to five insect swarms attack nearby enemies. Low damage, but they can cull and slow."]],"magnified-area-ii":["Magnified Area II","Support gem, level 3, 5 Intelligence",["45% increased area. Costs 30% more mana."]],"rapid-casting-ii":["Rapid Casting II","Support gem, level 4, 5 Intelligence",["20% increased cast speed."]],"clarity-ii":["Clarity II","Support gem, level 4, 5 Intelligence",["50% increased mana regeneration while the aura is on. +20 Spirit cost."]],"chaos-mastery":["Chaos Mastery","Support gem, level 5, 5 Intelligence",["+1 level to a chaos skill."]],"culling-strike-ii":["Culling Strike II","Support gem, level 5, 5 Dexterity",["Hits kill rares at 10% life and uniques at 5%. The threshold goes up for 20 seconds after each cull."]],"heightened-curse":["Heightened Curse","Support gem, level 5, 5 Intelligence",["25% stronger curse. Costs 40% more mana."]],"maim":["Maim","Support gem, level 2, 5 Dexterity",["Hits slow movement speed by 30% for four seconds."]],"efficiency-ii":["Efficiency II","Support gem, level 4, 5 Strength",["40% less mana cost."]],"overabundance-ii":["Overabundance II","Support gem, level 4, 5 Dexterity",["+1 puddle, 40% less duration."]],"spell-cascade":["Spell Cascade","Support gem, level 1, 5 Intelligence",["Each cast places two more puddles, one on each side of the first in a random direction. The gem's 30% less damage doesn't affect the toads."]],"the-wicked-quill":["The Wicked Quill","Unique wand, about 1 Exalted",["Grants Chaos Bolt","31–41% more spell damage","+60–100 maximum mana","+7–13% chaos resistance","Spells have a 25% chance to inflict Withered on hit"]],"ghostwrithe":["Ghostwrithe","Unique body armour, about 10 Exalted",["+100 energy shield","+29–37% chaos resistance","35% of maximum life converted to energy shield"]],"deathrattle":["Deathrattle","Unique focus, about 1 Exalted",["+10–20 energy shield","13–16% more spell damage","+5–10 Intelligence","20% chance for energy shield to start recharging on kill"]],"the-everlasting-gaze":["The Everlasting Gaze","Unique amulet, about 1 Exalted",["+40–60 maximum mana","40–60% increased mana regeneration","Zealot's Oath: life regeneration goes to energy shield"]],"crown-of-the-victor":["Crown of the Victor","Unique helmet, level 5, about 13 Exalted",["+1 to level of all skills","Gain 10 life and 10 mana per kill","10–15% increased rarity of items found"]],"threaded-light":["Threaded Light","Unique focus, level 6, about 1 Exalted",["50–70% increased energy shield","30–40% increased mana regeneration","8–12% increased spell damage per 10 Spirit"]],"wanderlust":["Wanderlust","Unique boots, level 11, about 2 Exalted",["20% increased movement speed","Slows don't affect you"]],"doedres-tenure":["Doedre's Tenure","Unique gloves, level 16, about 1 Exalted",["100% increased spell damage","+20–30 energy shield","+10–15 Intelligence","Spells take 0.1 seconds longer to cast"]],"beacon-of-azis":["Beacon of Azis","Unique amulet, level 30, about 1 Exalted",["+30 Spirit","+10–15 Spirit","+60–100 maximum mana"]],"the-runebinders-alloy":["The Runebinder's Alloy","",["Removes a random mod from a rare item and adds a fixed one. On a wand that's +1 to Limit for Elemental Skills. About 2 Chaos."]],"windscream":["Windscream","Unique boots, level 33, about 13 Exalted",["15–20% increased movement speed","50–100% increased energy shield","Curses have no activation delay","You can apply an additional curse","10–20% faster curse cast speed"]],"omen-of-dextral-crystallisation":["Omen of Dextral Crystallisation","",["The next alloy only removes suffixes. About 5 Chaos."]],"blackened-heart":["Blackened Heart","",["Lich notable. Makes the 30% extra chaos damage from Necromantic Conduit (Unholy Might) 4% stronger per 100 maximum mana."]],"rupture-the-soul":["Rupture the Soul","",["Lich notable. Cursed enemies killed by you or by allies near you have a 33% chance to explode for a quarter of their maximum life as chaos damage."]],"incessant-cacophony":["Incessant Cacophony","",["Lich notable. Your curses last forever and you can apply an additional curse."]],"heart-of-the-well":["Heart of the Well","Unique jewel, about 1 Divine",["Four random mods","You want: 40–60% increased energy shield from body armour, 7–13% of damage gained as chaos"]],"pale-sovereigns-demand":["Pale Sovereign's Demand","Unique jewel",["Grants two or three affinities","You want: Moderate Liturgy (+1 to Limit for curse skills, one more puddle)"]],"laviangas-spirits":["Lavianga's Spirits","Unique mana flask, level 49, about 1 Divine",["Always active, can't be used","70–80% reduced amount recovered"]],"nascent-hope":["Nascent Hope","Unique charm, level 12, about 3 Chaos",["Used when you become frozen","Energy shield starts recharging on use"]],"blasphemy":["Blasphemy","Skill gem, level 26",["60 Spirit. Turns a curse into an aura around you. The curse is about 40% weaker."]],"sigil-of-power":["Sigil of Power","",["Skill from a Chiming Staff. Circle on the ground for 12 seconds, 28 in this build. You get a stage for every 50% of your maximum mana spent inside, up to four. Each stage is about 15% more spell damage."]],"well-of-souls":["Well of Souls","",["Reveals the mod on a desecrated item. An item can only have one desecrated mod."]],"altered-collarbone":["Altered Collarbone","",["Desecrates a rare ring, amulet or belt, with a chance for an otherworldly mod. About 11 Chaos."]],"void":["Void","Notable, step 48",["29% increased chaos damage","Enemies you curse have −3% chaos resistance"]]};
+</script>
+<script>
+// Small conveniences. Every page reads fine without them.
+(function () {
+  var d = document, tip = null;
+  d.documentElement.classList.add('js');
+
+  // tooltips on names from the game
+  function el(tag, text, cls) { var e = d.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; }
+  function show(build, x, y) {
+    if (!tip) { tip = el('div'); tip.id = 'tip'; tip.setAttribute('role', 'tooltip'); d.body.appendChild(tip); }
+    tip.textContent = ''; build(tip); tip.style.display = 'block'; tip.style.left = '0'; tip.style.top = '0';
+    var w = tip.offsetWidth, h = tip.offsetHeight, sx = window.scrollX, sy = window.scrollY, vw = d.documentElement.clientWidth, vh = window.innerHeight;
+    var left = Math.max(8, Math.min(x + 14, vw - w - 8)), top = y + 20; if (top + h > vh - 8) top = Math.max(8, y - h - 14);
+    tip.style.left = (left + sx) + 'px'; tip.style.top = (top + sy) + 'px';
+  }
+  function hide() { if (tip) tip.style.display = 'none'; }
+  window.TIP = { show: show, hide: hide, el: el };
+  function term(node) {
+    var t = window.TERMS && window.TERMS[node.getAttribute('data-t')]; if (!t) return null;
+    return function (box) { box.appendChild(el('b', t[0])); if (t[1]) box.appendChild(el('span', t[1], 'q')); var u = el('ul'); t[2].forEach(function (l) { u.appendChild(el('li', l)); }); box.appendChild(u); };
+  }
+  function from(e) { return e.target.closest ? e.target.closest('[data-t],[data-tip]') : null; }
+  function open(n, e) { var b = n.hasAttribute('data-t') ? term(n) : function (box) { n.getAttribute('data-tip').split('|').forEach(function (l, i) { box.appendChild(el(i ? 'div' : 'b', l)); }); }; if (b) show(b, e.clientX, e.clientY); }
+  d.addEventListener('pointermove', function (e) { if (e.pointerType !== 'mouse') return; var n = from(e); if (n) open(n, e); else if (!(e.target.closest && e.target.closest('.stage'))) hide(); });
+  d.addEventListener('click', function (e) { var n = from(e); if (n) open(n, e); else if (!(e.target.closest && e.target.closest('.stage'))) hide(); });
+  d.addEventListener('keydown', function (e) { if (e.key === 'Escape') hide(); });
+  window.addEventListener('scroll', hide, { passive: true });
+
+  // copy buttons
+  d.querySelectorAll('[data-copy]').forEach(function (b) {
+    var label = b.textContent;
+    b.addEventListener('click', function () {
+      var a = d.getElementById(b.getAttribute('data-copy'));
+      function done(ok) { b.textContent = ok ? 'Copied' : 'Press Ctrl+C'; setTimeout(function () { b.textContent = label; }, 2600); }
+      function old() { var det = a.closest('details'); if (det) det.open = true; a.focus(); a.select(); try { done(d.execCommand('copy')); } catch (x) { done(false); } }
+      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(a.value).then(function () { done(true); }, old); else old();
+    });
+  });
+
+  // checklists remember their ticks on this computer
+  d.querySelectorAll('.tick input').forEach(function (i) {
+    var key = 'witchtoad:' + i.id; try { i.checked = localStorage.getItem(key) === '1'; } catch (x) { }
+    i.addEventListener('change', function () { try { localStorage.setItem(key, i.checked ? '1' : '0'); } catch (x) { } });
+  });
+
+  // gear sets as tabs
+  var sets = [].slice.call(d.querySelectorAll('.set'));
+  if (sets.length) {
+    var bar = el('div', '', 'tabs'); bar.setAttribute('role', 'tablist'); bar.setAttribute('aria-label', 'Gear sets');
+    var pick = function (id, focus) { sets.forEach(function (s) { var on = s.id === id, b = d.getElementById('tab-' + s.id); s.hidden = !on; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; if (on && focus) b.focus(); }); };
+    sets.forEach(function (s, k) {
+      var b = el('button', s.getAttribute('data-name')); b.type = 'button'; b.id = 'tab-' + s.id; b.setAttribute('role', 'tab'); b.setAttribute('aria-controls', s.id); s.setAttribute('role', 'tabpanel'); s.setAttribute('aria-labelledby', b.id);
+      b.addEventListener('click', function () { pick(s.id); try { history.replaceState(null, '', '#' + s.id); } catch (x) { } });
+      b.addEventListener('keydown', function (e) { var n = e.key === 'ArrowRight' ? k + 1 : e.key === 'ArrowLeft' ? k - 1 : -1; if (n >= 0 && n < sets.length) { pick(sets[n].id, true); try { history.replaceState(null, '', '#' + sets[n].id); } catch (x) { } e.preventDefault(); } }); bar.appendChild(b);
+    });
+    sets[0].parentNode.insertBefore(bar, sets[0]);
+    var byHash = function (first) { var h = location.hash.slice(1), hit = sets.some(function (s) { return s.id === h; }); if (hit) { pick(h); bar.scrollIntoView(); } else if (first) pick(sets[0].id); };
+    byHash(true); window.addEventListener('hashchange', function () { byHash(false); });
+  }
+
+  // mark the section being read in the side list
+  var links = {}, side = d.querySelectorAll('.side a'); side.forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+  if (side.length && 'IntersectionObserver' in window) {
+    var secs = [].slice.call(d.querySelectorAll('main section[id]'));
+    var upd = function () { var cur = null; secs.forEach(function (s) { if (s.getBoundingClientRect().top < 160) cur = s; }); side.forEach(function (a) { a.classList.remove('on'); }); if (cur && links[cur.id]) links[cur.id].classList.add('on'); };
+    var io = new IntersectionObserver(upd, { rootMargin: '-150px 0px -60% 0px', threshold: [0, 1] }); secs.forEach(function (s) { io.observe(s); }); window.addEventListener('scroll', upd, { passive: true }); upd();
+  }
+})();
+</script>
+</body>
+</html>
