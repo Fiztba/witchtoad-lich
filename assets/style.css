@@ -5,7 +5,7 @@
   --plate: #17251e; --plate2: #21342a; --pline: #3a5044; --pink: #e4ecd8; --pink2: #a9baa5; --solid: #17251e; --ctx: #768676;
   --accent: #ae3b0b; --on-accent: #fffaf4; --belly: #f08b52; --moss: #55713a; --edge: transparent;
   --gem: #0b6662; --uni: #8a4310; --rare: #6f5a06; --cur: #665838;
-  --str: #e2836a; --dex: #93c763; --int: #74b3ea;
+  --str: #e2836a; --dex: #93c763; --int: #74b3ea; --gold: #e8c65a;
   --t-ink: #1d3027; --t-mid: #4f7352; --t-lite: #abc08e; --t-belly: #d9581c; --t-web: #5d7a55; --puddle: #cbd6b4; --puddle2: #b3c398;
   --body: "Toad Sans", "Fira Sans", "Segoe UI", sans-serif; --head: "Toad Caps", "Alegreya SC", Georgia, serif;
   --wide: 1160px;
@@ -83,16 +83,19 @@ figcaption { font-size: .9rem; line-height: 1.5; color: var(--ink2); margin-top:
 
 /* gem links, laid out like the skill panel in the game */
 .links { padding: .5rem 1.3rem; margin: 1.3rem 0 1.6rem; }
+.cap { margin: 0; padding: .9rem 0 0; max-width: none; font-size: .86rem; line-height: 1.3; color: var(--pink2); }
 .lk { display: grid; grid-template-columns: 215px minmax(0, 1fr); gap: 0 1rem; padding: 1rem 0 .95rem; border-bottom: 1px solid var(--pline); align-items: start; }
 .lk:last-child { border-bottom: 0; }
 .sk { display: flex; gap: .8rem; align-items: center; line-height: 1.25; min-height: 46px; } .sk b { display: block; font-size: 1.04rem; } .sk i { font-style: normal; font-size: .84rem; color: var(--pink2); }
-.hex { flex: none; width: 46px; height: 46px; display: grid; place-items: center; font-weight: 500; font-size: 1rem; color: #10201a; background: var(--int); clip-path: polygon(50% 0, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%); }
+.hex { flex: none; width: 46px; height: 46px; display: grid; place-items: center; font-weight: 500; font-size: .86rem; letter-spacing: -.02em; color: #10201a; background: var(--int); clip-path: polygon(50% 0, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%); }
 .sup { list-style: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 0; padding: 0; position: relative; }
 .sup li { position: relative; text-align: center; overflow-wrap: normal; font-size: .86rem; line-height: 1.25; padding: 0 .12rem; }
 .sup li::before { content: ""; position: absolute; top: 15px; left: -50%; width: 100%; height: 2px; background: var(--pline); }
 .sup li:first-child::before { left: -.4rem; width: calc(50% + .4rem); }
 .sock { position: relative; z-index: 1; display: grid; place-items: center; width: 32px; height: 32px; margin: 0 auto .35rem; border-radius: 50%; background: var(--plate2); border: 2.5px solid var(--int); font-weight: 500; font-size: .86rem; }
+.nb { white-space: nowrap; }
 .str .sock { border-color: var(--str); } .dex .sock { border-color: var(--dex); }
+.sup em { display: block; margin-top: .12rem; font-style: normal; font-weight: 500; font-size: .84rem; color: var(--gold); }
 .key { font-size: .88rem; color: var(--ink2); margin: -.9rem 0 1.6rem; }
 
 /* tree drawings */
@@ -211,5 +214,8 @@ textarea { width: 100%; font: .84rem/1.4 ui-monospace, Consolas, monospace; colo
 }
 @media (max-width: 540px) { .scroll th, .scroll td, .scroll td.n, .scroll th.n { padding-right: .5rem; } .scroll td:last-child, .scroll th:last-child { padding-right: 0; } }
 @media (max-width: 385px) { .scroll table { font-size: .86rem; } }
+@media (max-width: 380px), (min-width: 541px) and (max-width: 610px) { .nb { white-space: normal; } }
+@media (min-width: 541px) and (max-width: 610px) { .sup li { font-size: .76rem; } }
 @media (max-width: 400px) { .scroll .tight { font-size: .82rem; } .scroll .tight th:not(:last-child), .scroll .tight td:not(:last-child) { padding-right: .25rem; } }
+@media (max-width: 375px) { .scroll .tight { font-size: .76rem; } .scroll .tight th:not(:last-child), .scroll .tight td:not(:last-child) { padding-right: .1rem; } }
 @media print { .top nav, .side, .btn, .tabs, .viewer button, .bar2 { display: none; } body { background: #fff; } .set[hidden] { display: block; } }

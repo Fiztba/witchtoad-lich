@@ -1065,17 +1065,17 @@
    "id": "Metadata/Items/Gems/SkillGemContagion",
    "level_interval": [
     1,
-    53
+    15
    ],
    "additional_text": "Cast first, on one monster in the pack.",
    "support_skills": [
     {
-     "id": "Metadata/Items/Gem/SupportGemSwiftAffliction",
-     "additional_text": "Uncut Support Gem level 1"
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+     "additional_text": "Uncut Support Gem level 1. 2nd to get."
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
-     "additional_text": "Uncut Support Gem level 1"
+     "id": "Metadata/Items/Gem/SupportGemSwiftAffliction",
+     "additional_text": "Uncut Support Gem level 1. 3rd to get."
     }
    ]
   },
@@ -1093,15 +1093,15 @@
     6,
     15
    ],
-   "additional_text": "Cast second, on the same monster.",
+   "additional_text": "Cast second, on the same monster. Your best Uncut Skill Gem always goes here.",
    "support_skills": [
     {
      "id": "Metadata/Items/Gem/SupportGemSwiftAffliction",
-     "additional_text": "Uncut Support Gem level 1"
+     "additional_text": "Uncut Support Gem level 1. 1st to get."
     },
     {
      "id": "Metadata/Items/Gems/SupportGemInspiration",
-     "additional_text": "Uncut Support Gem level 1"
+     "additional_text": "Uncut Support Gem level 1. 4th to get."
     }
    ]
   },
@@ -1114,34 +1114,66 @@
    "additional_text": "Aura. Put your first Gemcutter's Prisms in it."
   },
   {
+   "id": "Metadata/Items/Gem/SkillGemWitheringPresence",
+   "level_interval": [
+    16,
+    32
+   ],
+   "additional_text": "Aura. Put your first Gemcutter's Prisms in it.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistence",
+     "additional_text": "Uncut Support Gem level 1. 5th to get."
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemContagion",
+   "level_interval": [
+    16,
+    32
+   ],
+   "additional_text": "Cast first, on one monster in the pack.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+     "additional_text": "Uncut Support Gem level 1. 3rd to get."
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemSwiftAffliction",
+     "additional_text": "Uncut Support Gem level 1. 4th to get."
+    }
+   ]
+  },
+  {
    "id": "Metadata/Items/Gems/SkillGemEssenceDrain",
    "level_interval": [
     16,
     32
    ],
-   "additional_text": "Cast second, on the same monster.",
+   "additional_text": "Cast second, on the same monster. Your best Uncut Skill Gem always goes here.",
    "support_skills": [
     {
-     "id": "Metadata/Items/Gem/SupportGemSwiftAffliction",
-     "additional_text": "Uncut Support Gem level 1"
+     "id": "Metadata/Items/Gem/SupportGemConsideredCasting",
+     "additional_text": "Uncut Support Gem level 2. 1st to get."
     },
     {
-     "id": "Metadata/Items/Gem/SupportGemConsideredCasting",
-     "additional_text": "Uncut Support Gem level 2"
+     "id": "Metadata/Items/Gem/SupportGemSwiftAffliction",
+     "additional_text": "Uncut Support Gem level 1. 2nd to get."
     }
    ]
   },
   {
    "id": "Metadata/Items/Gem/SkillGemWitheringPresence",
    "level_interval": [
-    16,
+    33,
     45
    ],
    "additional_text": "Aura. Put your first Gemcutter's Prisms in it.",
    "support_skills": [
     {
      "id": "Metadata/Items/Gems/SupportGemPersistence",
-     "additional_text": "Uncut Support Gem level 1"
+     "additional_text": "Uncut Support Gem level 1. 6th to get."
     }
    ]
   },
@@ -1155,7 +1187,7 @@
    "support_skills": [
     {
      "id": "Metadata/Items/Gems/SupportGemPersistence",
-     "additional_text": "Uncut Support Gem level 1"
+     "additional_text": "Uncut Support Gem level 1. 7th to get."
     }
    ]
   },
@@ -1165,11 +1197,11 @@
     33,
     45
    ],
-   "additional_text": "For rares and bosses.",
+   "additional_text": "For rares and bosses. Keep it within two gem levels of your best skill.",
    "support_skills": [
     {
      "id": "Metadata/Items/Gems/SupportGemPersistence",
-     "additional_text": "Uncut Support Gem level 1"
+     "additional_text": "Uncut Support Gem level 1."
     }
    ]
   },
@@ -1182,12 +1214,30 @@
    "additional_text": "Totem for bosses.",
    "support_skills": [
     {
-     "id": "Metadata/Items/Gems/SupportGemControlledDestruction",
-     "additional_text": "Uncut Support Gem level 1"
+     "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
+     "additional_text": "Uncut Support Gem level 1. 8th to get."
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
-     "additional_text": "Uncut Support Gem level 1"
+     "id": "Metadata/Items/Gems/SupportGemControlledDestruction",
+     "additional_text": "Uncut Support Gem level 1. 9th to get."
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemContagion",
+   "level_interval": [
+    33,
+    53
+   ],
+   "additional_text": "Cast first, on one monster in the pack.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+     "additional_text": "Uncut Support Gem level 1. 4th to get."
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemSwiftAffliction",
+     "additional_text": "Uncut Support Gem level 1. 5th to get."
     }
    ]
   },
@@ -1197,19 +1247,19 @@
     33,
     53
    ],
-   "additional_text": "Cast second, on the same monster.",
+   "additional_text": "Cast second, on the same monster. Your best Uncut Skill Gem always goes here.",
    "support_skills": [
     {
-     "id": "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo",
-     "additional_text": "Uncut Support Gem level 3"
+     "id": "Metadata/Items/Gem/SupportGemConsideredCasting",
+     "additional_text": "Uncut Support Gem level 2. 1st to get."
     },
     {
-     "id": "Metadata/Items/Gem/SupportGemConsideredCasting",
-     "additional_text": "Uncut Support Gem level 2"
+     "id": "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo",
+     "additional_text": "Uncut Support Gem level 3. 2nd to get."
     },
     {
      "id": "Metadata/Items/Gem/SupportGemAcrimony",
-     "additional_text": "Uncut Support Gem level 2"
+     "additional_text": "Uncut Support Gem level 2. 3rd to get."
     }
    ]
   },
@@ -1223,11 +1273,11 @@
    "support_skills": [
     {
      "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
-     "additional_text": "Uncut Support Gem level 3"
+     "additional_text": "Uncut Support Gem level 3. 6th to get."
     },
     {
      "id": "Metadata/Items/Gems/SupportGemClarity",
-     "additional_text": "Uncut Support Gem level 1"
+     "additional_text": "Uncut Support Gem level 1."
     }
    ]
   },
@@ -1241,7 +1291,11 @@
    "support_skills": [
     {
      "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
-     "additional_text": "Uncut Support Gem level 4"
+     "additional_text": "Uncut Support Gem level 4. 7th to get."
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+     "additional_text": "Uncut Support Gem level 3. 8th to get."
     }
    ]
   },
@@ -1255,7 +1309,7 @@
    "support_skills": [
     {
      "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
-     "additional_text": "Uncut Support Gem level 3"
+     "additional_text": "Uncut Support Gem level 3."
     }
    ]
   },
@@ -1265,11 +1319,11 @@
     46,
     53
    ],
-   "additional_text": "For rares and bosses.",
+   "additional_text": "For rares and bosses. Keep it within two gem levels of your best skill.",
    "support_skills": [
     {
      "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
-     "additional_text": "Uncut Support Gem level 3"
+     "additional_text": "Uncut Support Gem level 3."
     }
    ]
   },
@@ -1277,21 +1331,57 @@
    "id": "Metadata/Items/Gem/SkillGemDarkEffigy",
    "level_interval": [
     46,
-    64
+    53
    ],
    "additional_text": "Totem for bosses.",
    "support_skills": [
     {
-     "id": "Metadata/Items/Gems/SupportGemControlledDestruction",
-     "additional_text": "Uncut Support Gem level 1"
+     "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
+     "additional_text": "Uncut Support Gem level 1. 9th to get."
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
-     "additional_text": "Uncut Support Gem level 1"
+     "id": "Metadata/Items/Gems/SupportGemControlledDestruction",
+     "additional_text": "Uncut Support Gem level 1. 10th to get."
     },
     {
      "id": "Metadata/Items/Gems/SupportGemArcaneTempoTwo",
-     "additional_text": "Uncut Support Gem level 4"
+     "additional_text": "Uncut Support Gem level 4."
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemWitheringPresence",
+   "level_interval": [
+    54,
+    64
+   ],
+   "additional_text": "Aura. Put your first Gemcutter's Prisms in it.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+     "additional_text": "Uncut Support Gem level 3. 7th to get."
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemClarityTwo",
+     "additional_text": "Uncut Support Gem level 4."
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemConvalescence",
+   "level_interval": [
+    54,
+    64
+   ],
+   "additional_text": "Aura. Use it when your energy shield is low.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+     "additional_text": "Uncut Support Gem level 4. 8th to get."
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+     "additional_text": "Uncut Support Gem level 3. 9th to get."
     }
    ]
   },
@@ -1305,11 +1395,11 @@
    "support_skills": [
     {
      "id": "Metadata/Items/Gem/SupportGemCullingStrikeTwo",
-     "additional_text": "Uncut Support Gem level 5"
+     "additional_text": "Uncut Support Gem level 5. 13th to get."
     },
     {
      "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
-     "additional_text": "Uncut Support Gem level 3"
+     "additional_text": "Uncut Support Gem level 3."
     }
    ]
   },
@@ -1319,15 +1409,37 @@
     54,
     64
    ],
-   "additional_text": "For rares and bosses.",
+   "additional_text": "For rares and bosses. Keep it within two gem levels of your best skill.",
    "support_skills": [
     {
-     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
-     "additional_text": "Uncut Support Gem level 3"
+     "id": "Metadata/Items/Gems/SupportGemHeightenedCurse",
+     "additional_text": "Uncut Support Gem level 5. 10th to get."
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemHeightenedCurse",
-     "additional_text": "Uncut Support Gem level 5"
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+     "additional_text": "Uncut Support Gem level 3."
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemDarkEffigy",
+   "level_interval": [
+    54,
+    64
+   ],
+   "additional_text": "Totem for bosses.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
+     "additional_text": "Uncut Support Gem level 1. 11th to get."
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemControlledDestruction",
+     "additional_text": "Uncut Support Gem level 1. 12th to get."
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemArcaneTempoTwo",
+     "additional_text": "Uncut Support Gem level 4."
     }
    ]
   },
@@ -1340,16 +1452,16 @@
    "additional_text": "Cast first, on one monster in the pack.",
    "support_skills": [
     {
-     "id": "Metadata/Items/Gem/SupportGemSwiftAffliction",
-     "additional_text": "Uncut Support Gem level 1"
-    },
-    {
      "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
-     "additional_text": "Uncut Support Gem level 1"
+     "additional_text": "Uncut Support Gem level 1. 5th to get."
     },
     {
-     "id": "Metadata/Items/Gems/SupportGemChaosMastery",
-     "additional_text": "Uncut Support Gem level 5"
+     "id": "Metadata/Items/Gem/SupportGemSwiftAffliction",
+     "additional_text": "Uncut Support Gem level 1. 6th to get."
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemAcrimony",
+     "additional_text": "Uncut Support Gem level 2."
     }
    ]
   },
@@ -1359,151 +1471,183 @@
     54,
     64
    ],
-   "additional_text": "Cast second, on the same monster.",
+   "additional_text": "Cast second, on the same monster. Your best Uncut Skill Gem always goes here.",
    "support_skills": [
     {
-     "id": "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo",
-     "additional_text": "Uncut Support Gem level 3"
+     "id": "Metadata/Items/Gem/SupportGemConsideredCasting",
+     "additional_text": "Uncut Support Gem level 2. 1st to get."
     },
     {
-     "id": "Metadata/Items/Gem/SupportGemConsideredCasting",
-     "additional_text": "Uncut Support Gem level 2"
+     "id": "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo",
+     "additional_text": "Uncut Support Gem level 3. 2nd to get."
     },
     {
      "id": "Metadata/Items/Gem/SupportGemAcrimony",
-     "additional_text": "Uncut Support Gem level 2"
+     "additional_text": "Uncut Support Gem level 2. 3rd to get."
     },
     {
      "id": "Metadata/Items/Gems/SupportGemChaosMastery",
-     "additional_text": "Uncut Support Gem level 5"
+     "additional_text": "Uncut Support Gem level 5. 4th to get."
     }
    ]
   },
   {
    "id": "Metadata/Items/Gem/SkillGemWitheringPresence",
    "level_interval": [
-    54,
-    100
+    65,
+    69
    ],
    "additional_text": "Aura. Put your first Gemcutter's Prisms in it.",
    "support_skills": [
     {
      "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
-     "additional_text": "Uncut Support Gem level 3"
+     "additional_text": "Uncut Support Gem level 3. 5th to get."
     },
     {
      "id": "Metadata/Items/Gems/SupportGemClarityTwo",
-     "additional_text": "Uncut Support Gem level 4"
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemChaosMastery",
-     "additional_text": "Uncut Support Gem level 5"
+     "additional_text": "Uncut Support Gem level 4. 6th to get."
     }
    ]
   },
   {
    "id": "Metadata/Items/Gem/SkillGemConvalescence",
    "level_interval": [
-    54,
+    65,
+    69
+   ],
+   "additional_text": "Aura. Use it when your energy shield is low.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+     "additional_text": "Uncut Support Gem level 4. 7th to get."
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+     "additional_text": "Uncut Support Gem level 3. 8th to get."
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemRavenousSwarm",
+   "level_interval": [
+    65,
+    69
+   ],
+   "additional_text": "Aura. Culls and slows.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemCullingStrikeTwo",
+     "additional_text": "Uncut Support Gem level 5. 10th to get."
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemMaim",
+     "additional_text": "Uncut Support Gem level 2."
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gems/SkillGemDespair",
+   "level_interval": [
+    65,
+    69
+   ],
+   "additional_text": "For rares and bosses. Keep it within two gem levels of your best skill.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
+     "additional_text": "Uncut Support Gem level 4. 9th to get."
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+     "additional_text": "Uncut Support Gem level 3."
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemElementalWeakness",
+   "level_interval": [
+    65,
+    69
+   ],
+   "additional_text": "Toads. Your best Uncut Skill Gem always goes here.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemDoedresUndoing",
+     "additional_text": "Lineage support, level 65. 1st to get."
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemSpellCascade",
+     "additional_text": "Uncut Support Gem level 1. 2nd to get."
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemOverabundanceTwo",
+     "additional_text": "Uncut Support Gem level 4. 3rd to get."
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemControlledDestruction",
+     "additional_text": "Uncut Support Gem level 1. 4th to get."
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemElementalWeakness",
+   "level_interval": [
+    65,
+    69
+   ],
+   "additional_text": "Toads. Map links.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gem/SupportGemDoedresUndoing",
+     "additional_text": "Lineage support, level 65. 1st to get."
+    },
+    {
+     "id": "Metadata/Items/Gem/SupportGemSpellCascade",
+     "additional_text": "Uncut Support Gem level 1. 2nd to get."
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemControlledDestruction",
+     "additional_text": "Uncut Support Gem level 1. 3rd to get."
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
+     "additional_text": "Uncut Support Gem level 4. 4th to get."
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemWitheringPresence",
+   "level_interval": [
+    70,
+    100
+   ],
+   "additional_text": "Aura. Put your first Gemcutter's Prisms in it.",
+   "support_skills": [
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+     "additional_text": "Uncut Support Gem level 3. 6th to get."
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemClarityTwo",
+     "additional_text": "Uncut Support Gem level 4. 7th to get."
+    }
+   ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemConvalescence",
+   "level_interval": [
+    70,
     100
    ],
    "additional_text": "Aura. Use it when your energy shield is low.",
    "support_skills": [
     {
      "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
-     "additional_text": "Uncut Support Gem level 4"
+     "additional_text": "Uncut Support Gem level 4. 8th to get."
     },
     {
      "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
-     "additional_text": "Uncut Support Gem level 3"
-    }
-   ]
-  },
-  {
-   "id": "Metadata/Items/Gem/SkillGemRavenousSwarm",
-   "level_interval": [
-    65,
-    69
-   ],
-   "additional_text": "Aura. Culls and slows.",
-   "support_skills": [
-    {
-     "id": "Metadata/Items/Gem/SupportGemCullingStrikeTwo",
-     "additional_text": "Uncut Support Gem level 5"
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemMaim",
-     "additional_text": "Uncut Support Gem level 2"
-    }
-   ]
-  },
-  {
-   "id": "Metadata/Items/Gems/SkillGemDespair",
-   "level_interval": [
-    65,
-    69
-   ],
-   "additional_text": "For rares and bosses.",
-   "support_skills": [
-    {
-     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
-     "additional_text": "Uncut Support Gem level 3"
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
-     "additional_text": "Uncut Support Gem level 4"
-    }
-   ]
-  },
-  {
-   "id": "Metadata/Items/Gem/SkillGemElementalWeakness",
-   "level_interval": [
-    65,
-    69
-   ],
-   "additional_text": "Toads.",
-   "support_skills": [
-    {
-     "id": "Metadata/Items/Gem/SupportGemDoedresUndoing",
-     "additional_text": "Lineage support, level 65"
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemOverabundanceTwo",
-     "additional_text": "Uncut Support Gem level 4"
-    },
-    {
-     "id": "Metadata/Items/Gem/SupportGemSpellCascade",
-     "additional_text": "Uncut Support Gem level 1"
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemControlledDestruction",
-     "additional_text": "Uncut Support Gem level 1"
-    }
-   ]
-  },
-  {
-   "id": "Metadata/Items/Gem/SkillGemElementalWeakness",
-   "level_interval": [
-    65,
-    69
-   ],
-   "additional_text": "Toads. Map links.",
-   "support_skills": [
-    {
-     "id": "Metadata/Items/Gem/SupportGemDoedresUndoing",
-     "additional_text": "Lineage support, level 65"
-    },
-    {
-     "id": "Metadata/Items/Gem/SupportGemSpellCascade",
-     "additional_text": "Uncut Support Gem level 1"
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemControlledDestruction",
-     "additional_text": "Uncut Support Gem level 1"
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
-     "additional_text": "Uncut Support Gem level 4"
+     "additional_text": "Uncut Support Gem level 3. 9th to get."
     }
    ]
   },
@@ -1517,15 +1661,15 @@
    "support_skills": [
     {
      "id": "Metadata/Items/Gem/SupportGemCullingStrikeTwo",
-     "additional_text": "Uncut Support Gem level 5"
+     "additional_text": "Uncut Support Gem level 5. 12th to get."
     },
     {
      "id": "Metadata/Items/Gems/SupportGemMaim",
-     "additional_text": "Uncut Support Gem level 2"
+     "additional_text": "Uncut Support Gem level 2."
     },
     {
      "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
-     "additional_text": "Uncut Support Gem level 3"
+     "additional_text": "Uncut Support Gem level 3."
     }
    ]
   },
@@ -1535,19 +1679,19 @@
     70,
     100
    ],
-   "additional_text": "For rares and bosses.",
+   "additional_text": "For rares and bosses. Keep it within two gem levels of your best skill.",
    "support_skills": [
     {
+     "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
+     "additional_text": "Uncut Support Gem level 4. 10th to get."
+    },
+    {
      "id": "Metadata/Items/Gems/SupportGemHeightenedCurse",
-     "additional_text": "Uncut Support Gem level 5"
+     "additional_text": "Uncut Support Gem level 5. 11th to get."
     },
     {
      "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
-     "additional_text": "Uncut Support Gem level 3"
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
-     "additional_text": "Uncut Support Gem level 4"
+     "additional_text": "Uncut Support Gem level 3."
     }
    ]
   },
@@ -1557,27 +1701,27 @@
     70,
     100
    ],
-   "additional_text": "Toads. Boss links.",
+   "additional_text": "Toads. Your best Uncut Skill Gem always goes here. Boss links.",
    "support_skills": [
     {
      "id": "Metadata/Items/Gem/SupportGemDoedresUndoing",
-     "additional_text": "Lineage support, level 65"
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemOverabundanceTwo",
-     "additional_text": "Uncut Support Gem level 4"
+     "additional_text": "Lineage support, level 65. 1st to get."
     },
     {
      "id": "Metadata/Items/Gem/SupportGemSpellCascade",
-     "additional_text": "Uncut Support Gem level 1"
+     "additional_text": "Uncut Support Gem level 1. 2nd to get."
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemOverabundanceTwo",
+     "additional_text": "Uncut Support Gem level 4. 3rd to get."
     },
     {
      "id": "Metadata/Items/Gems/SupportGemControlledDestruction",
-     "additional_text": "Uncut Support Gem level 1"
+     "additional_text": "Uncut Support Gem level 1. 4th to get."
     },
     {
      "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
-     "additional_text": "Uncut Support Gem level 1"
+     "additional_text": "Uncut Support Gem level 1. 5th to get."
     }
    ]
   },
@@ -1591,23 +1735,23 @@
    "support_skills": [
     {
      "id": "Metadata/Items/Gem/SupportGemDoedresUndoing",
-     "additional_text": "Lineage support, level 65"
+     "additional_text": "Lineage support, level 65. 1st to get."
     },
     {
      "id": "Metadata/Items/Gem/SupportGemSpellCascade",
-     "additional_text": "Uncut Support Gem level 1"
+     "additional_text": "Uncut Support Gem level 1. 2nd to get."
     },
     {
      "id": "Metadata/Items/Gems/SupportGemControlledDestruction",
-     "additional_text": "Uncut Support Gem level 1"
+     "additional_text": "Uncut Support Gem level 1. 3rd to get."
     },
     {
      "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
-     "additional_text": "Uncut Support Gem level 4"
+     "additional_text": "Uncut Support Gem level 4. 4th to get."
     },
     {
      "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
-     "additional_text": "Uncut Support Gem level 3"
+     "additional_text": "Uncut Support Gem level 3. 5th to get."
     }
    ]
   },
@@ -1621,15 +1765,15 @@
    "support_skills": [
     {
      "id": "Metadata/Items/Gems/SupportGemHeightenedCurse",
-     "additional_text": "Uncut Support Gem level 5"
-    },
-    {
-     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
-     "additional_text": "Uncut Support Gem level 3"
+     "additional_text": "Uncut Support Gem level 5."
     },
     {
      "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
-     "additional_text": "Uncut Support Gem level 4"
+     "additional_text": "Uncut Support Gem level 4."
+    },
+    {
+     "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+     "additional_text": "Uncut Support Gem level 3."
     }
    ]
   }
