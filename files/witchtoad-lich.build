@@ -1057,9 +1057,9 @@
    "id": "Metadata/Items/Gems/SkillGemChaosbolt",
    "level_interval": [
     1,
-    64
+    5
    ],
-   "additional_text": "Comes with the wand. Use it on bosses between Essence Drain casts."
+   "additional_text": "Comes with the wand. Use it until you have Essence Drain."
   },
   {
    "id": "Metadata/Items/Gems/SkillGemContagion",
@@ -1078,6 +1078,14 @@
      "additional_text": "Uncut Support Gem level 1"
     }
    ]
+  },
+  {
+   "id": "Metadata/Items/Gem/SkillGemManaDrain",
+   "level_interval": [
+    6,
+    64
+   ],
+   "additional_text": "Comes with Lifesprig. Use it on bosses when you run low on mana."
   },
   {
    "id": "Metadata/Items/Gems/SkillGemEssenceDrain",
@@ -1632,10 +1640,20 @@
    "slot_x": 0,
    "level_interval": [
     1,
-    64
+    5
    ],
    "additional_text": "<unique>{The Wicked Quill}\nGrants Chaos Bolt\n31–41% more spell damage\n+60–100 maximum mana\n+7–13% chaos resistance\nSpells have a 25% chance to inflict Withered on hit",
    "unique_name": "The Wicked Quill"
+  },
+  {
+   "inventory_id": "Weapon1",
+   "slot_x": 0,
+   "level_interval": [
+    6,
+    64
+   ],
+   "additional_text": "<unique>{Lifesprig}\nGrants Mana Drain\n+1–3 to level of all spell skills\n5–10% increased cast speed\n+10–20 maximum mana\nRegenerate 5–10 life per second if you cast a spell recently\nYou want: +3 levels",
+   "unique_name": "Lifesprig"
   },
   {
    "inventory_id": "Offhand1",
