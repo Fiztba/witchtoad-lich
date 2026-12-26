@@ -10,15 +10,22 @@
   --body: "Toad Sans", "Fira Sans", "Segoe UI", sans-serif; --head: "Toad Caps", "Alegreya SC", Georgia, serif;
   --wide: 1160px;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --page: #121a16; --sheet: #19241e; --ink: #dfe7d3; --ink2: #a5b5a3; --line: #33443a; --line2: #26342c;
-    --plate: #0c1310; --plate2: #18241d; --pline: #2f4238; --pink: #dfe7d3; --pink2: #9fb09e; --solid: #2c4637; --ctx: #6d7e72;
-    --accent: #f08b52; --on-accent: #1a0d05; --belly: #f08b52; --moss: #9dbb74; --edge: #2a3a31;
-    --gem: #5bc8bf; --uni: #e09a5e; --rare: #e2cf62; --cur: #cbbd95;
-    --t-ink: #35513f; --t-mid: #6b9370; --t-lite: #c3d6a6; --t-belly: #e4642a; --t-web: #55765a; --puddle: #223329; --puddle2: #3a5445;
-  }
+/* the dark colors. build.py writes them out twice: for systems set to dark, and for the switch at the top of the page */
+@media (prefers-color-scheme: dark) { :root:not([data-theme=light]) {
+  --page: #121a16; --sheet: #19241e; --ink: #dfe7d3; --ink2: #a5b5a3; --line: #33443a; --line2: #26342c;
+  --plate: #0c1310; --plate2: #18241d; --pline: #2f4238; --pink: #dfe7d3; --pink2: #9fb09e; --solid: #2c4637; --ctx: #6d7e72;
+  --accent: #f08b52; --on-accent: #1a0d05; --belly: #f08b52; --moss: #9dbb74; --edge: #2a3a31;
+  --gem: #5bc8bf; --uni: #e09a5e; --rare: #e2cf62; --cur: #cbbd95;
+  --t-ink: #35513f; --t-mid: #6b9370; --t-lite: #c3d6a6; --t-belly: #e4642a; --t-web: #55765a; --puddle: #223329; --puddle2: #3a5445;
+} }
+:root[data-theme=dark] {
+  --page: #121a16; --sheet: #19241e; --ink: #dfe7d3; --ink2: #a5b5a3; --line: #33443a; --line2: #26342c;
+  --plate: #0c1310; --plate2: #18241d; --pline: #2f4238; --pink: #dfe7d3; --pink2: #9fb09e; --solid: #2c4637; --ctx: #6d7e72;
+  --accent: #f08b52; --on-accent: #1a0d05; --belly: #f08b52; --moss: #9dbb74; --edge: #2a3a31;
+  --gem: #5bc8bf; --uni: #e09a5e; --rare: #e2cf62; --cur: #cbbd95;
+  --t-ink: #35513f; --t-mid: #6b9370; --t-lite: #c3d6a6; --t-belly: #e4642a; --t-web: #55765a; --puddle: #223329; --puddle2: #3a5445;
 }
+:root[data-theme=light] { color-scheme: light; } :root[data-theme=dark] { color-scheme: dark; }
 * { box-sizing: border-box; }
 html { scroll-padding-top: 1.2rem; -webkit-text-size-adjust: 100%; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
@@ -46,6 +53,11 @@ small, .small { font-size: .88rem; line-height: 1.5; } p.small { max-width: 47em
 .top nav a { text-decoration: none; padding: .3rem 0; border-bottom: 3px solid transparent; }
 .top nav a:hover { border-color: var(--line); color: inherit; }
 .top nav a[aria-current] { border-color: var(--accent); font-weight: 500; }
+.tools { display: flex; align-items: center; gap: .5rem; }
+.tool { font: 400 .9rem/1.1 var(--body); color: var(--ink); background: none; border: 1px solid var(--line); border-radius: 4px; padding: .5rem .65rem; text-align: center; text-decoration: none; white-space: nowrap; cursor: pointer; }
+.tool:hover { color: inherit; border-color: var(--accent); }
+#theme { display: none; padding: .42rem; } .js #theme { display: block; } #theme svg { display: block; width: 1.12rem; height: 1.12rem; }
+@media (max-width: 920px) { .top { column-gap: .5rem; } .top nav { order: 1; flex-basis: 100%; } }
 
 /* page frame: contents at the side, text in the middle */
 .frame { max-width: var(--wide); margin: 0 auto; padding: 1.6rem 1.5rem 4rem; display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 0 3.4rem; }
@@ -218,4 +230,4 @@ textarea { width: 100%; font: .84rem/1.4 ui-monospace, Consolas, monospace; colo
 @media (min-width: 541px) and (max-width: 610px) { .sup li { font-size: .76rem; } }
 @media (max-width: 400px) { .scroll .tight { font-size: .82rem; } .scroll .tight th:not(:last-child), .scroll .tight td:not(:last-child) { padding-right: .25rem; } }
 @media (max-width: 375px) { .scroll .tight { font-size: .76rem; } .scroll .tight th:not(:last-child), .scroll .tight td:not(:last-child) { padding-right: .1rem; } }
-@media print { .top nav, .side, .btn, .tabs, .viewer button, .bar2 { display: none; } body { background: #fff; } .set[hidden] { display: block; } }
+@media print { .top nav, .tools, .side, .btn, .tabs, .viewer button, .bar2 { display: none; } body { background: #fff; } .set[hidden] { display: block; } }
