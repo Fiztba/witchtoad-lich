@@ -68,7 +68,7 @@
 <div class="scroll"><table><thead><tr><th>Gear</th><th class="n">Enfeeble level with gear</th><th class="n">Less boss damage</th><th class="n">EHP without</th><th class="n">EHP with</th></tr></thead><tbody><tr><td>Midgame with Doedre's Damning</td><td class="n">21</td><td class="n">26%</td><td class="n">28,086</td><td class="n">37,962</td></tr><tr><td>Endgame</td><td class="n">33</td><td class="n">36%</td><td class="n">37,110</td><td class="n">58,098</td></tr><tr><td>Min-max</td><td class="n">31</td><td class="n">44%</td><td class="n">52,274</td><td class="n">93,519</td></tr></tbody></table></div>
 <p>A level 33 Enfeeble lowers a monster's damage by 35%. Heightened Curse, quality, the wand and the curse nodes on the tree double that, and a boss halves it again. On rares your curses are 30% weaker.</p>
 <p>You pay for it with a ring slot. In the Endgame set that's 10% less damage for 57% more EHP.</p>
-<p>The Min-max set gets more out of a lower level because its gloves, wand, ring and jewel add 75% increased curse magnitude. In the Endgame set only the wand has any, 16%.</p>
+<p>Enfeeble is two levels lower in the Min-max set because the wand and focus don't have levels for all spells there. It's still stronger, because the gloves, wand, ring and jewel add 75% increased curse magnitude. In the Endgame set only the wand has any, 16%.</p>
 </section>
 
 <section id="normal-monsters">
@@ -221,14 +221,24 @@ var TERMS={"doedres-undoing":["Doedre's Undoing","Lineage support gem, 5 Intelli
   sw.addEventListener('click', function () { var t = dark() ? 'light' : 'dark'; if ((t === 'dark') === sys.matches) t = null; theme(t); try { if (t) localStorage.setItem(KEY, t); else localStorage.removeItem(KEY); } catch (x) { } });
   if (sys.addEventListener) sys.addEventListener('change', label); window.addEventListener('storage', stored); window.addEventListener('pageshow', function (e) { if (e.persisted) stored(); }); label();
 
-  // the PoB code at the top of every page. If it can't be copied, the link goes to the text field with the code
+  // the PoB code at the top of every page. Some browsers block the clipboard, then the old way of copying still works. Only if that fails too, the link goes to the text field with the code
+  function select(t) {
+    var a = d.createElement('textarea'), was = d.activeElement, ok = false; a.value = t; a.readOnly = true; a.style.cssText = 'position:fixed;top:0;left:0;width:1px;height:1px;padding:0;border:0;opacity:0;font-size:16px';
+    d.body.appendChild(a); a.focus({ preventScroll: true }); a.setSelectionRange(0, t.length); try { ok = d.execCommand('copy'); } catch (x) { } a.remove(); if (was && was.focus) was.focus({ preventScroll: true }); return ok;
+  }
+  function copy(p) {
+    var c = window.isSecureContext && navigator.clipboard, first;
+    // Safari only allows it right in the click, so the text goes in as a promise
+    try { first = c.write([new ClipboardItem({ 'text/plain': p.then(function (t) { return new Blob([t], { type: 'text/plain' }); }) })]); } catch (x) { first = Promise.reject(x); }
+    return first.catch(function () { return p.then(function (t) { return c.writeText(t); }); }).catch(function () { return p.then(function (t) { if (!select(t)) throw 0; }); });
+  }
   d.querySelectorAll('[data-pob]').forEach(function (b) {
     var text = b.textContent, code = null;
-    function load() { if (!code && window.fetch) { code = fetch(b.getAttribute('data-pob')).then(function (r) { if (!r.ok) throw 0; return r.text(); }); code.catch(function () { }); } return code; }
+    function load() { if (!code && window.fetch) { code = fetch(b.getAttribute('data-pob')).then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(function (t) { return t.trim(); }); code.catch(function () { }); } return code; }
     b.addEventListener('pointerenter', load); b.addEventListener('focus', load);
     b.addEventListener('click', function (e) {
-      if (e.ctrlKey || e.metaKey || e.shiftKey || !window.fetch || !navigator.clipboard || !window.isSecureContext) return;
-      e.preventDefault(); b.style.minWidth = b.offsetWidth + 'px'; load().then(function (t) { return navigator.clipboard.writeText(t.trim()); }).then(function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = text; }, 2600); }, function () { location.href = b.href; });
+      if (e.ctrlKey || e.metaKey || e.shiftKey || !window.fetch) return;
+      e.preventDefault(); b.style.minWidth = b.offsetWidth + 'px'; copy(load()).then(function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = text; }, 2600); }, function () { location.href = b.href; });
     });
   });
 

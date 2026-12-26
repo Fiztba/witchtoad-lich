@@ -76,10 +76,10 @@
 <p>In the Midgame set a cast with boss links costs 338 of your 777 mana, and you regenerate 159 per second. Below 35% mana you lose the extra chaos damage from <span class="k" data-t="necromantic-conduit" tabindex="0">Necromantic Conduit</span>, almost 20% of your DPS. Dropping under it for a second or two after a cast is fine, just don't stay there.</p>
 <h3>Low ES</h3>
 <p>Back off and use <span class="g" data-t="convalescence">Convalescence</span>. The cast takes half a second and slows you. After that your ES refills in eight seconds and damage can't interrupt it. The cooldown is 21 seconds. Without Convalescence, recharge starts five seconds after the last time you took damage.</p>
-<h3 id="map-mods">Map mods</h3>
+<h3 id="map-mods">Waystone mods</h3>
 <p>These hurt the most at tier 15 and up. The percentages are for the Endgame set.</p>
 <ul>
-<li><b>Less effect of curses on monsters.</b> Enfeeble and Despair lose almost half their strength. The toads still work.</li>
+<li><b>Less effect of curses on monsters.</b> Enfeeble and Despair lose almost half their strength. On bosses that's about 15% less DPS and 20% less EHP. The toads still work.</li>
 <li><b>Extra chaos damage, lower maximum resistances, elemental penetration.</b> Each one is about 15% less EHP.</li>
 <li><b>Less recovery rate of life and ES.</b> A full recharge takes 13 seconds instead of 8.</li>
 <li><b>Less cooldown recovery.</b> Convalescence comes back after 29 seconds instead of 21.</li>
@@ -220,14 +220,24 @@ var TERMS={"doedres-undoing":["Doedre's Undoing","Lineage support gem, 5 Intelli
   sw.addEventListener('click', function () { var t = dark() ? 'light' : 'dark'; if ((t === 'dark') === sys.matches) t = null; theme(t); try { if (t) localStorage.setItem(KEY, t); else localStorage.removeItem(KEY); } catch (x) { } });
   if (sys.addEventListener) sys.addEventListener('change', label); window.addEventListener('storage', stored); window.addEventListener('pageshow', function (e) { if (e.persisted) stored(); }); label();
 
-  // the PoB code at the top of every page. If it can't be copied, the link goes to the text field with the code
+  // the PoB code at the top of every page. Some browsers block the clipboard, then the old way of copying still works. Only if that fails too, the link goes to the text field with the code
+  function select(t) {
+    var a = d.createElement('textarea'), was = d.activeElement, ok = false; a.value = t; a.readOnly = true; a.style.cssText = 'position:fixed;top:0;left:0;width:1px;height:1px;padding:0;border:0;opacity:0;font-size:16px';
+    d.body.appendChild(a); a.focus({ preventScroll: true }); a.setSelectionRange(0, t.length); try { ok = d.execCommand('copy'); } catch (x) { } a.remove(); if (was && was.focus) was.focus({ preventScroll: true }); return ok;
+  }
+  function copy(p) {
+    var c = window.isSecureContext && navigator.clipboard, first;
+    // Safari only allows it right in the click, so the text goes in as a promise
+    try { first = c.write([new ClipboardItem({ 'text/plain': p.then(function (t) { return new Blob([t], { type: 'text/plain' }); }) })]); } catch (x) { first = Promise.reject(x); }
+    return first.catch(function () { return p.then(function (t) { return c.writeText(t); }); }).catch(function () { return p.then(function (t) { if (!select(t)) throw 0; }); });
+  }
   d.querySelectorAll('[data-pob]').forEach(function (b) {
     var text = b.textContent, code = null;
-    function load() { if (!code && window.fetch) { code = fetch(b.getAttribute('data-pob')).then(function (r) { if (!r.ok) throw 0; return r.text(); }); code.catch(function () { }); } return code; }
+    function load() { if (!code && window.fetch) { code = fetch(b.getAttribute('data-pob')).then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(function (t) { return t.trim(); }); code.catch(function () { }); } return code; }
     b.addEventListener('pointerenter', load); b.addEventListener('focus', load);
     b.addEventListener('click', function (e) {
-      if (e.ctrlKey || e.metaKey || e.shiftKey || !window.fetch || !navigator.clipboard || !window.isSecureContext) return;
-      e.preventDefault(); b.style.minWidth = b.offsetWidth + 'px'; load().then(function (t) { return navigator.clipboard.writeText(t.trim()); }).then(function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = text; }, 2600); }, function () { location.href = b.href; });
+      if (e.ctrlKey || e.metaKey || e.shiftKey || !window.fetch) return;
+      e.preventDefault(); b.style.minWidth = b.offsetWidth + 'px'; copy(load()).then(function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = text; }, 2600); }, function () { location.href = b.href; });
     });
   });
 

@@ -138,14 +138,24 @@ var TERMS={"doedres-undoing":["Doedre's Undoing","Lineage support gem, 5 Intelli
   sw.addEventListener('click', function () { var t = dark() ? 'light' : 'dark'; if ((t === 'dark') === sys.matches) t = null; theme(t); try { if (t) localStorage.setItem(KEY, t); else localStorage.removeItem(KEY); } catch (x) { } });
   if (sys.addEventListener) sys.addEventListener('change', label); window.addEventListener('storage', stored); window.addEventListener('pageshow', function (e) { if (e.persisted) stored(); }); label();
 
-  // the PoB code at the top of every page. If it can't be copied, the link goes to the text field with the code
+  // the PoB code at the top of every page. Some browsers block the clipboard, then the old way of copying still works. Only if that fails too, the link goes to the text field with the code
+  function select(t) {
+    var a = d.createElement('textarea'), was = d.activeElement, ok = false; a.value = t; a.readOnly = true; a.style.cssText = 'position:fixed;top:0;left:0;width:1px;height:1px;padding:0;border:0;opacity:0;font-size:16px';
+    d.body.appendChild(a); a.focus({ preventScroll: true }); a.setSelectionRange(0, t.length); try { ok = d.execCommand('copy'); } catch (x) { } a.remove(); if (was && was.focus) was.focus({ preventScroll: true }); return ok;
+  }
+  function copy(p) {
+    var c = window.isSecureContext && navigator.clipboard, first;
+    // Safari only allows it right in the click, so the text goes in as a promise
+    try { first = c.write([new ClipboardItem({ 'text/plain': p.then(function (t) { return new Blob([t], { type: 'text/plain' }); }) })]); } catch (x) { first = Promise.reject(x); }
+    return first.catch(function () { return p.then(function (t) { return c.writeText(t); }); }).catch(function () { return p.then(function (t) { if (!select(t)) throw 0; }); });
+  }
   d.querySelectorAll('[data-pob]').forEach(function (b) {
     var text = b.textContent, code = null;
-    function load() { if (!code && window.fetch) { code = fetch(b.getAttribute('data-pob')).then(function (r) { if (!r.ok) throw 0; return r.text(); }); code.catch(function () { }); } return code; }
+    function load() { if (!code && window.fetch) { code = fetch(b.getAttribute('data-pob')).then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(function (t) { return t.trim(); }); code.catch(function () { }); } return code; }
     b.addEventListener('pointerenter', load); b.addEventListener('focus', load);
     b.addEventListener('click', function (e) {
-      if (e.ctrlKey || e.metaKey || e.shiftKey || !window.fetch || !navigator.clipboard || !window.isSecureContext) return;
-      e.preventDefault(); b.style.minWidth = b.offsetWidth + 'px'; load().then(function (t) { return navigator.clipboard.writeText(t.trim()); }).then(function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = text; }, 2600); }, function () { location.href = b.href; });
+      if (e.ctrlKey || e.metaKey || e.shiftKey || !window.fetch) return;
+      e.preventDefault(); b.style.minWidth = b.offsetWidth + 'px'; copy(load()).then(function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = text; }, 2600); }, function () { location.href = b.href; });
     });
   });
 
@@ -215,8 +225,8 @@ var TREE={"full":[-3350,-12400,8050,-1300],"start":[0,-1491],"route":[[4739,-138
   function fit(b) {
     var cw = stage.clientWidth, ch = stage.clientHeight, W = 0, H = 0, L = leg < 0 ? [N, N] : T.legs[leg], on = T.route.filter(function (n, i) { return leg < 0 || legOf(i + 1) === leg; }).concat([[0].concat(leg < 0 ? T.start : T.route[L[0] - 1].slice(9, 11))]);
     for (var s = L[0]; s <= L[1]; s++) { say(ghost, s); W = Math.max(W, ghost.offsetWidth); H = Math.max(H, ghost.offsetHeight); }
-    ghost.textContent = ''; W += ghost.offsetLeft + 6; H += ghost.offsetTop + 6; var Z = zooms.offsetLeft - 6, B = zooms.offsetTop + zooms.offsetHeight + 6, k = Math.max(b.w / cw, b.h / ch), v;
-    function free(q) { v = { x: b.x + b.w / 2 + (q[0] * .03 - .5) * cw * k, y: b.y + b.h / 2 + (q[1] * .03 - .5) * ch * k, w: cw * k, h: ch * k }; return !on.some(function (n) { var x = (n[1] - v.x) / k, y = (n[2] - v.y) / k, r = 90 / k + 5; return x < r || y < r + 18 || x + r > cw || y + r > ch || (x - r < W && y - r < H) || (x + r > Z && y - r < B); }); }
+    ghost.textContent = ''; W += ghost.offsetLeft + 6; H += ghost.offsetTop + 6; var Z = zooms.offsetLeft - 6, B = zooms.offsetTop + zooms.offsetHeight + 6, k = Math.max(b.w / cw, b.h / ch), side = leg < 0 ? 16 : 0, v; // on the full tree the last point on the right needs room for its number
+    function free(q) { v = { x: b.x + b.w / 2 + (q[0] * .03 - .5) * cw * k, y: b.y + b.h / 2 + (q[1] * .03 - .5) * ch * k, w: cw * k, h: ch * k }; return !on.some(function (n) { var x = (n[1] - v.x) / k, y = (n[2] - v.y) / k, r = 90 / k + 5; return x < r || y < r + 18 || x + r + side > cw || y + r > ch || (x - r < W && y - r < H) || (x + r > Z && y - r < B); }); }
     for (s = 0; s < 40; s++, k *= 1.03) if (shifts.some(free)) return v;
     free([0, 0]); return v;
   }
@@ -252,7 +262,7 @@ var TREE={"full":[-3350,-12400,8050,-1300],"start":[0,-1491],"route":[[4739,-138
   var under = null;
   function covers() { under = [T.start.concat(90, 0)]; T.route.forEach(function (n, i) { under.push([n[1], n[2], n[3] >= 1 && n[3] <= 3 ? 74 : 50, i + 1]); var p = d.createElementNS(SVG, 'path'); p.setAttribute('d', n[8]); for (var q = 30, L = p.getTotalLength(); q < L; q += 40) { var a = p.getPointAtLength(q); under.push([a.x, a.y, 0, i + 1]); } }); }
   function labels() {
-    var g = $('t-labs'), k = scale(), fs = 13 / k, h = fs * 1.15, fixed = [], names = [], NONE = { cost: 90 }; g.textContent = ''; if (!(k > 0 && isFinite(k))) return; if (!under) covers();
+    var g = $('t-labs'), k = scale(), fs = 13 / k, h = fs * 1.15, rim = 8 / k, fixed = [], names = [], NONE = { cost: 90 }; g.textContent = ''; if (!(k > 0 && isFinite(k))) return; if (!under) covers();
     var far = k < .125, L = leg >= 0 ? T.legs[leg] : null, drawn = L ? L[1] : N;
     [$('now')].concat([].slice.call(zooms.children)).forEach(function (e) { var p = e.parentNode === stage ? { offsetLeft: 0, offsetTop: 0 } : zooms; fixed.push({ x: view.x + (p.offsetLeft + e.offsetLeft - 3) / k, y: view.y + (p.offsetTop + e.offsetTop - 3) / k, w: (e.offsetWidth + 6) / k, h: (e.offsetHeight + 6) / k }); });
     function meet(a, b) { return a.x < b.x + b.w && a.x + a.w > b.x && a.y < b.y + b.h && a.y + a.h > b.y; }
@@ -261,7 +271,7 @@ var TREE={"full":[-3350,-12400,8050,-1300],"start":[0,-1491],"route":[[4739,-138
       var x = n[1], y = n[2], r = 74 + (i + 1 === step && leg >= 0 ? 11 : 7) / k, a = r * .5, b = r * .75, o = { x: x, at: NONE, spots: [] }, near = under.filter(function (u) { return u[3] <= drawn && !(u[2] && u[3] === i + 1) && Math.abs(u[0] - x) < 26 * fs && Math.abs(u[1] - y) < h + 2 * r; });
       // right, left, above, below, then the four corners. The cost is in pixels of covered line. Covered points count for more, above all the big ones, or the name seems to belong to them
       function add(t, more) { var w = t.length * fs * .56; [[x + r, y - h / 2, 'start', 0], [x - r - w, y - h / 2, 'end', 1], [x - w / 2, y - r - h, 'middle', 6], [x - w / 2, y + r, 'middle', 6], [x + a, y + b, 'start', 10], [x - a - w, y + b, 'end', 10], [x + a, y - b - h, 'start', 10], [x - a - w, y - b - h, 'end', 10]].forEach(function (q) {
-        var c = q[3] + more, p = { x: q[0], y: q[1], w: w, h: h, side: q[2], text: t }; if (p.x < view.x || p.x + w > view.x + view.w || p.y < view.y || p.y + h > view.y + view.h || fixed.some(function (f) { return meet(p, f); })) return;
+        var c = q[3] + more, p = { x: q[0], y: q[1], w: w, h: h, side: q[2], text: t }; if (p.x < view.x + rim || p.x + w > view.x + view.w - rim || p.y < view.y + rim || p.y + h > view.y + view.h - rim || fixed.some(function (f) { return meet(p, f); })) return;
         near.forEach(function (u) { var m = u[2] + (u[2] ? 2 / k : 0); if (u[0] > p.x - m && u[0] < p.x + w + m && u[1] > p.y - m && u[1] < p.y + h + m) c += u[2] > 50 ? 60 : u[2] ? 14 : 40 * k; }); p.cost = c; if (c < NONE.cost) o.spots.push(p);
       }); }
       add((far ? i + 1 + ' ' : '') + n[4], 0); if (far) add('' + (i + 1), 44); o.spots.sort(function (p, q) { return p.cost - q.cost; }); names.push(o);
